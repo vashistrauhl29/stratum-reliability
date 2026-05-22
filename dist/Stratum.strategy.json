@@ -1,0 +1,358 @@
+{
+  "meta": {
+    "title": "Stratum — Strategic & Feature Brief",
+    "subtitle": "The Reliability Operating System for Process Plants",
+    "tagline": "From asset pulse to plant performance.",
+    "audience": [
+      "Reliability & maintenance leadership in refining and chemicals",
+      "Consulting partners scoping digital-reliability transformations",
+      "VP Operations / VP Maintenance / CIO at downstream operators",
+      "Deloitte interview committees evaluating senior-manager candidates"
+    ],
+    "intent": "Explain Stratum in the language of the work it changes — not the technology behind it. A reader who finishes this brief should know which decisions the platform reshapes, which standards each score traces to, and how the eight modules compose into a single reliability operating system for a refining or chemicals site.",
+    "version": "1.0",
+    "generatedAt": "2026-05-22",
+    "author": "Rahul Vashisht",
+    "liveUrl": "https://stratum-reliability.vercel.app",
+    "repoUrl": "https://github.com/vashistrauhl29/stratum-reliability"
+  },
+
+  "positioningStatement": "Reliability decisions in a 250-kbpd refinery are taken across ten disconnected systems — SAP PM for work orders, IBM Maximo for inspections, AVEVA APM for vibration signatures, OSIsoft PI for the historian, Aspen Mtell for ML anomaly models, Excel for FMEA, PowerPoint for the steering committee, a spiral-bound binder for the LOTO checklist. Each system answers one question well; none of them answers the question a Reliability & Maintenance Architect actually faces: 'Which asset would cost us the most if it failed today, and what should we do about it before then?' Stratum collapses these layers onto a single asset record and runs every relevant analysis off it — criticality, digital twin, Weibull life, RUL, FMEA, RCFA, maintenance-strategy, transformation roadmap. The output is not a dashboard; it is the operating layer that turns reliability engineering into a programme with a quarterly ROI.",
+
+  "whyThisMattersNow": {
+    "context": "Refining margins compressed in 2024-2025 against a backdrop of forced energy-transition capital reallocation. Unplanned downtime — long the largest controllable loss in a refinery P&L — is now the single largest lever a downstream CFO can pull without permitting a new asset. At the same time the workforce that holds the institutional reliability knowledge is retiring, and the digital-twin / APM vendor stack has matured enough that a Reliability Architect can actually build a unified operating layer in months, not years. Deloitte's Industry Solutions Energy & Chemicals practice is recruiting senior managers specifically to architect that layer — IoT, AI, digital twins, predictive/preventive — for refining and chemicals clients in the $175 K–$322 K compensation band.",
+    "trendsForcingChange": [
+      "Reliability ↔ sustainability convergence: every unplanned shutdown drives flaring, venting and reprocessing — Scope 1 is now visibly correlated with MTBF.",
+      "Workforce attrition: 30 %+ of US refinery reliability engineers reach retirement in the next five years; explicit codification of method beats tribal knowledge.",
+      "APM maturation: AVEVA, GE, Aspen Mtell, IBM Maximo APM and SAP Asset Intelligence have stabilised; the integration problem is no longer 'will it work' but 'whose layer owns the decision'.",
+      "Process-safety regulatory pressure: API 754 Tier 1/2 reporting, OSHA PSM, EPA RMP audit cycles all reward proactive failure prevention over reactive incident reporting.",
+      "Carbon disclosure: TCFD-aligned Scope 1 reporting forces refiners to attribute emissions to specific assets and operating modes — only reliability data can close that loop."
+    ]
+  },
+
+  "painPoints": [
+    {
+      "id": "PP_UNPLANNED_DOWNTIME",
+      "name": "Unplanned downtime is the largest controllable margin loss",
+      "description": "A single critical-pump seal failure on a CDU can cost $4–6 M in lost margin before any maintenance dollar is spent. Most operators carry 8–14 unplanned shutdowns per year of varying scale. The cost is borne by the P&L; the prevention sits in the engineering organisation.",
+      "consequenceIfUnaddressed": "Persistent margin underperformance vs. top-quartile operators; trapped capital in turnaround inventory; HSE exposure when failures cascade.",
+      "addressedByModule": ["cockpit", "twin", "predictive"]
+    },
+    {
+      "id": "PP_ASSET_CRITICALITY_STALE",
+      "name": "Asset criticality has not been re-baselined since the last turnaround",
+      "description": "Most refining sites keep their criticality matrix in a controlled spreadsheet that gets touched once every five-year turnaround. Service conditions, crude slate, energy prices and HSE expectations have all changed in the meantime — but maintenance strategy still follows the old criticality call.",
+      "consequenceIfUnaddressed": "Money spent inspecting assets that no longer warrant it; assets that quietly moved into the critical tier go un-monitored until they fail.",
+      "addressedByModule": ["assets", "strategy"]
+    },
+    {
+      "id": "PP_FMEA_DRAWER",
+      "name": "FMEA & RCFA live in a drawer, not in the work-order system",
+      "description": "Engineering teams complete FMEAs once for new assets, then file them. RCFAs run after each incident, then file. None of it feeds back into the PM strategy in SAP PM or the alert thresholds in APM. Each new incident is investigated as if for the first time.",
+      "consequenceIfUnaddressed": "Recurring failure modes repeat; institutional learning never compounds; the next investigation costs as much as the last.",
+      "addressedByModule": ["fmea"]
+    },
+    {
+      "id": "PP_CALENDAR_PM_OVERSPEND",
+      "name": "Calendar-based PM is mis-calibrated to actual duty",
+      "description": "Pumps in light service receive the same quarterly PM as pumps in heavy service. The result is wasted craft hours on assets that didn't need it, and missed catches on assets that did. Industry studies consistently show 30–40 % of calendar PM has no measurable reliability benefit.",
+      "consequenceIfUnaddressed": "Inflated maintenance unit-rate ($/bbl); craft turnover from low-value work; reduced PdM coverage because the budget is consumed by PM.",
+      "addressedByModule": ["predictive", "strategy"]
+    },
+    {
+      "id": "PP_EAM_APM_DISCONNECT",
+      "name": "EAM (SAP PM / Maximo) and APM platforms don't share a decision layer",
+      "description": "APM tools generate alerts; EAM holds work orders. Alerts arrive in someone's inbox. Work orders are created (or not) at the technician's discretion. The link from a vibration spectrum to a work order is human, manual and frequently lossy.",
+      "consequenceIfUnaddressed": "PdM signal value leaks out before it becomes action; predictive coverage is wasted; the case for further APM investment collapses.",
+      "addressedByModule": ["strategy", "twin"]
+    },
+    {
+      "id": "PP_RELIABILITY_SUSTAINABILITY_DECOUPLED",
+      "name": "Reliability and sustainability are reported in different rooms",
+      "description": "Plant reliability reports to operations; carbon reports to sustainability. Yet flaring, venting and reprocessing during unplanned events are the largest controllable variation in Scope 1. Most refiners cannot quantify the carbon cost of a single unplanned shutdown.",
+      "consequenceIfUnaddressed": "Sustainability targets perceived as unrelated to maintenance; reliability programmes lose their largest qualitative argument; investor narrative weakens.",
+      "addressedByModule": ["cockpit", "twin"]
+    },
+    {
+      "id": "PP_RELIABILITY_PROGRAMME_LACKS_ROI",
+      "name": "Reliability programmes are evaluated on activity, not on dollars",
+      "description": "Programme owners report PdM coverage, RCFA closure rate, calibration completion — all activity metrics. Finance asks for ROI. The bridge between the two is rarely formalised.",
+      "consequenceIfUnaddressed": "Funding cuts in cost-control cycles; sponsor turnover when the programme owner changes; momentum loss across executive transitions.",
+      "addressedByModule": ["cockpit", "roadmap"]
+    },
+    {
+      "id": "PP_ARCHITECT_ROLE_AMBIGUOUS",
+      "name": "Nobody owns the operating layer across all these tools",
+      "description": "A Reliability & Maintenance Digital Transformation Architect is hired exactly to own this. But day-one they inherit a stack of point solutions, no canonical asset record, and a long list of stakeholders with veto power. The job is impossible to scope without a reference architecture.",
+      "consequenceIfUnaddressed": "Long ramp-up; political stalemate; programme abandonment after the first executive transition.",
+      "addressedByModule": ["about", "roadmap"]
+    }
+  ],
+
+  "modules": {
+    "cockpit": {
+      "n": "01",
+      "name": "Executive Cockpit",
+      "route": "/",
+      "operatorQuestion": "Where did our reliability programme move the P&L this quarter, and what is the next $10 M opportunity?",
+      "decisionItProduces": "VP-level go / hold / accelerate call on the reliability programme; communicates avoided-downtime $M and direction of MTBF / MTTR / OEE / Scope 1 to the steering committee.",
+      "ownerRole": "VP Operations, sponsoring the programme",
+      "cadence": "Monthly steering committee, quarterly board readout",
+      "underlyingMath": "Avoided-downtime $M = (baseline-period unplanned shutdowns × baseline duration × marginal margin $/hr) − (current-period equivalent). MTBF / MTTR rolled up from ISO 14224 taxonomy. OEE × planned production hours benchmarked against 2024 baseline. Scope 1 Δ tied to flaring & reprocessing events in the OSIsoft PI historian.",
+      "powerGiven": "Quantifies reliability programme impact in the only language the steering committee answers to. Turns 'we ran 12 RCFAs this quarter' into '$42.8 M avoided downtime, up 31 % YoY'."
+    },
+    "roadmap": {
+      "n": "02",
+      "name": "Transformation Roadmap",
+      "route": "/roadmap",
+      "operatorQuestion": "What are the five reliability pillars, where do they stand today, and which initiatives convert spend into measurable outcomes?",
+      "decisionItProduces": "Steering-committee approval of new initiatives, kill calls on under-performing ones, milestone re-baselining when an initiative slips.",
+      "ownerRole": "Reliability & Maintenance Architect (programme owner), VP Operations (sponsor)",
+      "cadence": "Quarterly Hoshin review; ad-hoc when an initiative slips or a new one is proposed",
+      "underlyingMath": "Hoshin Kanri policy deployment: 5 strategic L1 goals × 8 tactical L2 initiatives encoded as a correlation matrix (0 / weak / medium / strong). Each initiative carries plan-vs-actual spend, expected value ($M), progress %, and a status (Planning / Executing / Stabilizing / Closed). Programme ROI = sum(initiative value) ÷ sum(initiative spend); plan target 4× — current 4.6×.",
+      "powerGiven": "Makes the programme legible to a non-engineering audience. The X-matrix is the standard executive-facing artefact every steering committee already understands; tying initiatives back to it forces every dollar spent to map to a named L1 goal."
+    },
+    "assets": {
+      "n": "03",
+      "name": "Asset Register & Criticality",
+      "route": "/assets",
+      "operatorQuestion": "Of the sixty-four critical assets on site, which would cost us the most if they failed today, and is our inspection / monitoring strategy matched to that risk?",
+      "decisionItProduces": "Per-asset criticality re-classification (A→E); routing call into the appropriate maintenance strategy (PdM / CBM / PM / Inspect / RTF).",
+      "ownerRole": "Reliability Engineer / RBI Lead",
+      "cadence": "Annual full re-baseline; event-triggered re-classification after any Tier 1/2 PSE or design change",
+      "underlyingMath": "5×5 criticality matrix per API 580/581 — consequence (1-5) × likelihood (1-5). Bands: Low (≤4), Moderate (4-8), High (9-14), Very High (15-19), Extreme (20-25). Class A = score ≥17, Class B = 12-16, etc. Likelihood inflated by years-in-service / 22 (a 2018-vintage pump shifts up roughly one band by 2026). Consequence inflated by unit-criticality bias (CDU 1.0, FCC 0.95, HCU 0.92, …).",
+      "powerGiven": "Forces the conversation: 'we said this asset was Class C three years ago — is it still?' The 5×5 view collapses sixty-four assets onto one page where the answer is visible in three seconds."
+    },
+    "fmea": {
+      "n": "04",
+      "name": "FMEA · RCFA Workbench",
+      "route": "/fmea",
+      "operatorQuestion": "For the top failure modes on the critical fleet — what is the RPN, what controls do we have, what's still recommended, and which RCAs have closed the loop?",
+      "decisionItProduces": "FMEA mitigation actions added to the work-order backlog; RCFA closure status; recurring-failure pattern recognition across the case log.",
+      "ownerRole": "Reliability Engineer / RE Lead",
+      "cadence": "FMEA per critical asset, re-scored annually; RCFA per incident; case log reviewed monthly",
+      "underlyingMath": "SAE J1739 RPN = Severity × Occurrence × Detection (each 1-10). Open / Mitigated / Closed status by RPN threshold. Ishikawa fishbone uses the 6M decomposition (Man / Machine / Method / Material / Measurement / Environment). 5-Why traces follow the canonical Toyota structure with explicit root cause + preventive action.",
+      "powerGiven": "Pulls FMEA / RCFA out of the drawer and into a queryable workbench. Lets the RE Lead show the audit committee: 'every Class-A asset has an FMEA with RPN < 200, here's the evidence; every RCA we've closed in the last 12 months has a preventive action linked back to a work order'."
+    },
+    "twin": {
+      "n": "05",
+      "name": "Digital Twin · CDU-1 · P-101",
+      "route": "/twin",
+      "operatorQuestion": "What is the live state of the most critical rotating asset on the most critical unit, what failure mode is the spectrum pointing at, and how much money / carbon is current degradation costing per hour?",
+      "decisionItProduces": "Maintenance window scheduling for the asset (laser alignment, bearing change, seal replacement). Quantified business case if the recommendation needs steering-committee sign-off.",
+      "ownerRole": "Reliability Engineer monitoring the asset; Operations Manager approving the maintenance window",
+      "cadence": "Live (the twin); reviewed at the morning operations meeting and the weekly RE huddle",
+      "underlyingMath": "Vibration RMS ranked against ISO 10816 Class III thresholds (0.30 in/s alarm, 0.45 trip). FFT spectrum diagnoses dominant frequency — 1× RPM (looseness), 2× RPM (misalignment), bearing-fault frequencies (BPFO/BSF). Pump efficiency degradation: η_current = η_baseline − k × (vibration − 0.15). Excess power = rated × (η_baseline/η_current). Carbon = excess power × EPA eGRID 0.85 lb CO₂e/kWh. Cost = excess power × $0.085/kWh × 8760 h.",
+      "powerGiven": "Makes 'vibration is up on P-101' into '$87 K/yr excess energy + 9 lb/hr CO₂e + 42-day RUL — schedule a laser alignment within the next 14 days'. The translation from physics to business is the whole point."
+    },
+    "predictive": {
+      "n": "06",
+      "name": "APM · Predictive Engine",
+      "route": "/predictive",
+      "operatorQuestion": "Across the critical-asset fleet, which assets are nearest to a probabilistic failure, and where can we lengthen or shorten the maintenance interval without changing the risk envelope?",
+      "decisionItProduces": "Maintenance-interval adjustments (lengthen low-risk intervals; tighten where Weibull β suggests early-life failure mode is active). PdM model coverage expansion plan.",
+      "ownerRole": "APM Lead / Reliability Engineer",
+      "cadence": "Weekly alert review; quarterly Weibull re-fit; annual interval-optimisation pass",
+      "underlyingMath": "Two-parameter Weibull (β shape, η scale) fitted per asset. β < 1 → infant mortality (post-overhaul reviews); β ≈ 1 → random failure; β > 1 → wear-out. MTTF = η · Γ(1 + 1/β). Reliability at 8 760 h = exp(−(t/η)^β). RUL p10 / p50 / p90 percentiles from current-age remaining-life integration. Interval optimiser: minimises expected-cost = preventive-cost-rate + (failure-cost × failure-probability) subject to risk-after ≤ risk-tolerance band.",
+      "powerGiven": "Moves the conversation from 'we do PM every 90 days because we always have' to 'this asset's β is 2.3, so wear-out dominates — pushing the interval from 90 to 120 days saves $33 K/yr and only moves the risk-at-interval from 9.4 % to 7.6 %'."
+    },
+    "strategy": {
+      "n": "07",
+      "name": "Maintenance Strategy",
+      "route": "/strategy",
+      "operatorQuestion": "Per asset, is the current maintenance strategy (RTF / PM / CBM / PdM / Inspect) the right one — and what does the work-order backlog tell us about whether we can execute the change?",
+      "decisionItProduces": "Per-asset strategy upgrade decisions (RTF → PM → CBM → PdM ladder), feeding directly into the SAP PM / IBM Maximo work-order ruleset.",
+      "ownerRole": "Reliability Architect (designs the strategy), EAM Director (executes in SAP PM / Maximo)",
+      "cadence": "Annual full review; event-triggered after each major RCA",
+      "underlyingMath": "RCM logic per SAE JA1011 / JA1012. Strategy mapping by criticality: A → PdM, B → PdM/CBM, C → CBM, D → PM, E → Inspect-only / RTF. EAM connectors: SAP PM (S/4HANA), IBM Maximo 7.6.1, AVEVA APM, Aspen Mtell, OSIsoft PI, GE Predix APM. Cost breakdown per unit: PM ($M/yr) + PdM ($M/yr) + CM ($M/yr) — the target is shrinking CM and growing PdM.",
+      "powerGiven": "Makes the EAM ↔ APM bridge explicit. The connector list is the actual integration architecture; the strategy matrix is the per-asset decision the architect actually makes. The cost breakdown shows where every category dollar lands."
+    },
+    "about": {
+      "n": "08",
+      "name": "Methodology & Stack",
+      "route": "/about",
+      "operatorQuestion": "Where does every score, alarm and recommendation come from — and how would I defend it in a peer-review or audit?",
+      "decisionItProduces": "Reviewer confidence: each computed value traces to a named industry standard; the L1 / L2 / L3 architectural philosophy makes the operating-layer claim defensible.",
+      "ownerRole": "Reliability Architect explaining the system; auditor / sponsor verifying it",
+      "cadence": "On-demand — typically pulled up during steering-committee challenges or during onboarding of a new Reliability Engineer",
+      "underlyingMath": "References ten industry standards: ISO 14224 (taxonomy), API 580/581 (RBI), ISO 10816 (vibration), API 691 (machinery management), API 610/660/617/560 (equipment), SAE J1739 (FMEA), SAE JA1011 (RCM), Prosci ADKAR (change management), EPA eGRID 2024 (emissions), Hoshin Kanri (policy deployment). Three-layer architecture: L1 strategy (executive view), L2 asset (RE view), L3 operator (technician view).",
+      "powerGiven": "Stratum's defensibility. The whole platform is a thin layer above proven reliability engineering — nothing is invented; everything is composed. This is the page that survives the 'this looks like a black box' challenge."
+    }
+  },
+
+  "dataModel": {
+    "rootKey": "Seed",
+    "topLevelKeys": [
+      { "key": "meta",              "shape": "Site identity — name, capacity (kbpd), unit count, asset count, lastUpdated" },
+      { "key": "kpis",              "shape": "17 executive KPIs (MTBF, MTTR, OEE, avoided $M, PdM coverage, Scope 1, programme ROI…)" },
+      { "key": "topLosses",         "shape": "Top YTD production losses by unit, with $M and hours lost" },
+      { "key": "ytdTrend",          "shape": "12-month rolling MTBF / MTTR / OEE trend, including seasonal turnaround dip" },
+      { "key": "unitHealth",        "shape": "Per-unit health %, OEE %, critical-asset count, open work-orders" },
+      { "key": "assets",            "shape": "64 assets across 9 process units — tag, class, criticality, MTBF, RUL, strategy, OEM, install year, last/next PM" },
+      { "key": "criticalityMatrix", "shape": "25 cells of 5×5 matrix — consequence × likelihood, count, member tags, band" },
+      { "key": "twin",              "shape": "P-101 digital twin — 24h streams, FFT spectrum, degradation curve, alarms, energy/carbon impact" },
+      { "key": "predictive",        "shape": "Weibull params, p10/p50/p90 RUL, interval optimiser, PdM alerts, model coverage by unit" },
+      { "key": "fmea",              "shape": "RPN worksheet (14 rows), 6M fishbone, 5-Why cases, RCA case log (12 months), RPN histogram" },
+      { "key": "strategy",          "shape": "Strategy upgrade matrix (24 assets), work-orders (38), 13-week backlog, distribution, EAM/APM connectors (6), cost breakdown" },
+      { "key": "roadmap",           "shape": "5 Hoshin pillars, 8 initiatives, 7 milestones, X-matrix correlation, 9-stage value waterfall" },
+      { "key": "methodology",       "shape": "10 industry standards with scope & application" }
+    ],
+    "pipeline": "Python `scripts/build_seed.py` → public/data/seed.json (115 KB). Every page is server-rendered statically from this single file. No API routes; no runtime database."
+  },
+
+  "techStack": {
+    "framework": "Next.js 16 (App Router) · TypeScript",
+    "styling": "Tailwind v4 + bespoke design tokens (Glide aesthetic)",
+    "charts": "Recharts 3 (StackedBar, LineSeries, AreaSeries, HBarChart, VBarChart, Donut, GaugeArc, FFTChart, HorizonRange, Sparkline)",
+    "fonts": "Inter Tight (display) + JetBrains Mono (technical) via next/font/google",
+    "dataPipeline": "Pure Python — numpy + pandas — emitting public/data/seed.json. No live data source. No external API at runtime.",
+    "deployment": "Vercel (static prerender) — every route ○ Static; aliased to stratum-reliability.vercel.app",
+    "designSystem": {
+      "palette": "Ink (foundation) · Paper (backdrop) · Sage (primary accent) · Mist (dark surface) · Clay / Lilac (image-only) · Signal red/amber/blue (sparingly)",
+      "typography": "t-display / t-1 / t-2 / t-3 / t-4 scale (clamped to viewport); body-lg / body / body-sm; eyebrow + mono-sm for technical labels",
+      "surfaces": "card · surface-paper · surface-paper-2 · surface-ink · surface-mist · surface-sage · surface-sage-deep — with nested overrides for accents on dark surfaces",
+      "verifiedAccessibility": "WCAG AA contrast confirmed across all 8 routes via headless audit; alpha-blended chips noted as expected false positives"
+    }
+  },
+
+  "methodology": [
+    { "standard": "ISO 14224",       "scope": "Collection & exchange of reliability data for equipment",      "use": "Asset taxonomy, failure-mode codes, 5×5 criticality buckets used in the Asset Register" },
+    { "standard": "API 580 / 581",   "scope": "Risk-Based Inspection for pressure equipment",                 "use": "Consequence × likelihood scoring drives the Criticality Matrix and inspection cadence" },
+    { "standard": "ISO 10816",       "scope": "Mechanical vibration severity zones for rotating machinery",   "use": "Alarm 0.30 in/s, trip 0.45 in/s thresholds in the Digital Twin module" },
+    { "standard": "SAE J1739",       "scope": "Failure Mode & Effects Analysis (FMEA)",                       "use": "Severity × Occurrence × Detection = RPN scoring on the FMEA workbench" },
+    { "standard": "SAE JA1011/1012", "scope": "Reliability-Centred Maintenance (RCM)",                        "use": "Strategy decisions (RTF → PM → CBM → PdM) in Maintenance Strategy module" },
+    { "standard": "API 691",         "scope": "Risk-Based Machinery Management for rotating equipment",       "use": "Industry medians for MTBF/MTTR baselines and PdM coverage targets" },
+    { "standard": "API 610/660/617/560", "scope": "Pumps / exchangers / compressors / fired heaters",         "use": "Equipment taxonomy and rated-vs-actual deviation in the Digital Twin" },
+    { "standard": "Prosci ADKAR",    "scope": "Individual-level change adoption",                             "use": "Roadmap measures readiness across operators / craft / engineering" },
+    { "standard": "EPA eGRID 2024",  "scope": "Grid emission factor (lb CO₂e / kWh)",                         "use": "Translates excess pump power into Scope-1-adjacent carbon waste in the Cockpit" },
+    { "standard": "Hoshin Kanri",    "scope": "Cascading strategy → tactical → daily work",                   "use": "X-matrix in the Transformation Roadmap aligns L1 goals with L2 initiatives" }
+  ],
+
+  "personas": [
+    {
+      "role": "VP Operations (Sponsor)",
+      "primaryView": "/ Cockpit, /roadmap",
+      "decisionsTheyMake": [
+        "Approve / kill reliability initiatives at steering committee",
+        "Set the avoided-downtime $M target for the fiscal year",
+        "Adjudicate when an initiative slips against milestone plan"
+      ],
+      "frustration": "Hates being briefed on activity metrics when finance asks for ROI."
+    },
+    {
+      "role": "Reliability & Maintenance Architect (Programme Owner — the JD role)",
+      "primaryView": "All eight modules",
+      "decisionsTheyMake": [
+        "Architect the L1 strategy → L2 asset → L3 operator data flow",
+        "Choose EAM vs APM ownership boundaries (SAP PM vs Maximo vs AVEVA APM)",
+        "Author and own the Hoshin X-matrix"
+      ],
+      "frustration": "Inherits ten point solutions; spends six months building a reference architecture before any decision can be made."
+    },
+    {
+      "role": "Reliability Engineer (RE Lead)",
+      "primaryView": "/assets, /fmea, /twin, /predictive",
+      "decisionsTheyMake": [
+        "Per-asset criticality call (A through E)",
+        "Approve FMEA mitigation actions onto the work-order backlog",
+        "Authorise interval-optimisation changes"
+      ],
+      "frustration": "FMEA / RCFA effort gets locked away in spreadsheets; signal value evaporates."
+    },
+    {
+      "role": "EAM / APM Director",
+      "primaryView": "/strategy",
+      "decisionsTheyMake": [
+        "Configure work-order rules in SAP PM / IBM Maximo",
+        "Onboard new connectors (AVEVA APM, Aspen Mtell, OSIsoft PI)",
+        "Own the schedule-attainment metric"
+      ],
+      "frustration": "Owns the systems but not the strategy; gets work-order rules dictated late and inconsistently."
+    },
+    {
+      "role": "Shop-Floor Technician",
+      "primaryView": "Work order in SAP PM / Maximo (Stratum is upstream)",
+      "decisionsTheyMake": [
+        "Execute the work order; raise condition-found exceptions",
+        "Record metal temps, vibration readings, oil-sample numbers"
+      ],
+      "frustration": "Receives PdM alerts as Word documents and has to translate them into a work order by hand."
+    }
+  ],
+
+  "useCases": [
+    {
+      "name": "Monthly Reliability Steering Committee",
+      "owner": "VP Operations",
+      "flow": "Open / Cockpit → review avoided-downtime $M + Scope 1 trend → open / Roadmap → walk the 5 pillars and initiative status → flag any At-Risk milestone → close out actions."
+    },
+    {
+      "name": "Annual criticality re-baseline",
+      "owner": "RE Lead + Reliability Architect",
+      "flow": "/Assets → review each Class-A and Class-B asset → re-score consequence and likelihood after the year's PSEs and crude-slate changes → / Strategy → confirm the per-asset strategy is still aligned to the new criticality."
+    },
+    {
+      "name": "Live alert response (vibration alarm on P-101)",
+      "owner": "RE on duty",
+      "flow": "Alert in PdM queue → /Twin → confirm FFT diagnosis (2× misalignment) → /FMEA → confirm RPN and recommended mitigation (laser shaft alignment) → push to SAP PM as a condition-based work order → close the loop."
+    },
+    {
+      "name": "Initiative funding proposal",
+      "owner": "Reliability Architect",
+      "flow": "/Roadmap → propose new initiative tied to a pillar → /Cockpit → quantify avoided-downtime $M needed to clear payback → present to steering committee with the X-matrix as the executive narrative."
+    },
+    {
+      "name": "Audit-committee walk-through",
+      "owner": "Reliability Architect + Auditor",
+      "flow": "/About → walk through the ten standards → /Assets → show evidence of criticality re-baseline → /FMEA → confirm each Class-A asset has an open FMEA with RPN < threshold → /Strategy → trace the alert → work-order pipeline."
+    }
+  ],
+
+  "differentiation": {
+    "vsTraditionalAPM": [
+      "APM vendors (AVEVA, GE Predix, Aspen Mtell) deliver detection — Stratum is the operating layer that turns detection into a decision and a work order.",
+      "APM is owned by IT or by an APM Lead; Stratum is owned by the Reliability Architect who reports to the VP — different organisational gravity.",
+      "Stratum carries the strategic narrative (Hoshin) that APM platforms by design do not."
+    ],
+    "vsTraditionalEAM": [
+      "EAM (SAP PM, Maximo) is the system of record for work — but does not own the decision logic that should drive the work.",
+      "Stratum's strategy module produces the condition-based rules that EAM then executes.",
+      "EAM is configured once and rarely re-examined; Stratum is the layer where the re-examination actually happens."
+    ],
+    "whyAnArchitectShipsThis": "A Reliability & Maintenance Architect is hired to compose the operating layer above APM and EAM. Stratum is exactly that composition — built end-to-end, demonstrating the architecture and the engineering judgment that the JD asks for."
+  },
+
+  "successMetrics": {
+    "programmeKPIs": [
+      "Avoided unplanned downtime ($M / yr) — target ≥ $40 M for a 250 kbpd refinery",
+      "MTBF improvement YoY — target ≥ 15 %",
+      "MTTR reduction YoY — target ≥ 20 %",
+      "OEE — target ≥ 92 % top-quartile",
+      "PdM coverage of Class-A and B assets — target ≥ 90 %",
+      "RCFA closure rate within 60 days — target ≥ 85 %",
+      "Programme ROI — target ≥ 4×"
+    ],
+    "architectKPIs": [
+      "Number of EAM/APM connectors live — target 6+",
+      "Number of Class-A assets with current FMEA — target 100 %",
+      "Cycle time from PdM alert → SAP PM work order — target < 24 h",
+      "Hoshin milestones On-Track or Done — target ≥ 80 %"
+    ]
+  },
+
+  "roadmapFuture": [
+    "Phase 2 — extend the digital twin from a single CDU pump to the full CDU train (charge pump, fired heater, main fractionator, side strippers, reflux drum).",
+    "Phase 3 — bidirectional EAM write-back so the predictive engine creates SAP PM work orders directly with technician routing and parts reservation.",
+    "Phase 4 — Tier-1/2 PSE linkage so an RCA opens automatically when API 754 thresholds are crossed.",
+    "Phase 5 — multi-site fleet view, ranking all refineries in a portfolio by reliability score and surfacing the cross-site learnings."
+  ],
+
+  "constraints": {
+    "outOfScopeForV1": [
+      "No live MQTT ingest — the twin operates on pre-computed signals.",
+      "No live SAP PM / Maximo bidirectional write-back — connectors shown as architectural intent.",
+      "No multi-site / multi-refinery roll-up — single site only.",
+      "No on-prem deployment — Vercel static hosting only."
+    ]
+  }
+}
