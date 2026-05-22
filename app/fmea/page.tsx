@@ -46,7 +46,7 @@ export default function FmeaPage() {
   const topRpnItems = topRpn.map((r) => ({
     k: `${r.tag} · ${truncate(r.component, 20)}`,
     v: (
-      <span className="mono" style={{ color: rpnColor(r.rpn), fontWeight: 600 }}>
+      <span className="mono" style={{ color: rpnColor(r.rpn), fontWeight: 500 }}>
         RPN {r.rpn}
       </span>
     ),
@@ -86,9 +86,9 @@ export default function FmeaPage() {
       align: "right",
       mono: true,
       render: (r) => (
-        <strong style={{ color: rpnColor(r.rpn), fontFamily: "var(--font-mono)" }}>
+        <span style={{ color: rpnColor(r.rpn), fontFamily: "var(--font-mono)", fontWeight: 600 }}>
           {r.rpn}
-        </strong>
+        </span>
       ),
     },
     {
@@ -293,7 +293,7 @@ export default function FmeaPage() {
                         className="mono"
                         style={{
                           color: "var(--sage-600)",
-                          fontWeight: 600,
+                          fontWeight: 500,
                           fontSize: 13,
                           flex: "0 0 auto",
                           minWidth: 22,

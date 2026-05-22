@@ -48,7 +48,7 @@ export default function Page() {
       align: "right",
       width: "100px",
       render: (r) => (
-        <span style={{ fontFamily: "var(--font-mono)", color: "var(--ink-900)", fontWeight: 600 }}>
+        <span style={{ fontFamily: "var(--font-mono)", color: "var(--ink-900)", fontWeight: 500 }}>
           {musd(r.loss_musd)}
         </span>
       ),

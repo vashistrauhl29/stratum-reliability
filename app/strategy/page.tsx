@@ -99,7 +99,7 @@ export default function Page() {
       mono: true,
       width: "92px",
       render: (r) => (
-        <span style={{ fontFamily: "var(--font-mono)", color: "var(--ink-900)", fontWeight: 600 }}>
+        <span style={{ fontFamily: "var(--font-mono)", color: "var(--ink-900)", fontWeight: 500 }}>
           {r.tag}
         </span>
       ),
@@ -159,7 +159,7 @@ export default function Page() {
         const color = negative ? "var(--sage-600)" : "var(--ink-800)";
         const sign = r.delta_cost_kusd > 0 ? "+" : "";
         return (
-          <span style={{ fontFamily: "var(--font-mono)", color, fontWeight: 600 }}>
+          <span style={{ fontFamily: "var(--font-mono)", color, fontWeight: 500 }}>
             {`${sign}${kusd(r.delta_cost_kusd)}`}
           </span>
         );
@@ -171,7 +171,7 @@ export default function Page() {
       align: "right",
       width: "92px",
       render: (r) => (
-        <span style={{ color: "var(--sage-600)", fontFamily: "var(--font-mono)", fontWeight: 600 }}>
+        <span style={{ color: "var(--sage-600)", fontFamily: "var(--font-mono)", fontWeight: 500 }}>
           {r.delta_risk_pct.toFixed(1)}%
         </span>
       ),
@@ -187,7 +187,7 @@ export default function Page() {
       mono: true,
       width: "84px",
       render: (r) => (
-        <span style={{ fontFamily: "var(--font-mono)", color: "var(--ink-900)", fontWeight: 600 }}>
+        <span style={{ fontFamily: "var(--font-mono)", color: "var(--ink-900)", fontWeight: 500 }}>
           {r.id}
         </span>
       ),

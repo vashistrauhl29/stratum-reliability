@@ -386,13 +386,14 @@ export function Donut({
   return (
     <div style={{ width: "100%", height: size }}>
       <ResponsiveContainer>
-        <PieChart>
+        <PieChart margin={{ top: 4, right: 8, bottom: 4, left: 8 }}>
           <Pie
             data={data}
             dataKey="value"
             nameKey="name"
+            cx="34%"
             innerRadius={innerRadius}
-            outerRadius={Math.floor(size / 2 - 16)}
+            outerRadius={Math.floor(size / 2 - 18)}
             paddingAngle={2}
             stroke="none"
           >
@@ -401,7 +402,19 @@ export function Donut({
             ))}
           </Pie>
           <Tooltip contentStyle={tooltipStyle} labelStyle={tooltipLabel} itemStyle={tooltipItem} formatter={(v) => fmt(v, format)} />
-          <Legend wrapperStyle={{ fontFamily: "var(--font-mono)", fontSize: 11, color: AXIS }} iconType="square" />
+          <Legend
+            layout="vertical"
+            verticalAlign="middle"
+            align="right"
+            iconType="square"
+            wrapperStyle={{
+              fontFamily: "var(--font-mono)",
+              fontSize: 11,
+              color: AXIS,
+              paddingLeft: 12,
+              lineHeight: 1.6,
+            }}
+          />
         </PieChart>
       </ResponsiveContainer>
     </div>

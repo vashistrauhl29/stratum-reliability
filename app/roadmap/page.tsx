@@ -54,7 +54,7 @@ export default function Page() {
       align: "right",
       width: "110px",
       render: (r) => (
-        <span style={{ fontFamily: "var(--font-mono)", color: "var(--ink-900)", fontWeight: 600 }}>
+        <span style={{ fontFamily: "var(--font-mono)", color: "var(--ink-900)", fontWeight: 500 }}>
           {musd(r.value_musd)}
         </span>
       ),
@@ -180,19 +180,19 @@ export default function Page() {
         right={
           <div className="flex flex-wrap items-center gap-2 mono-sm" style={{ color: "var(--ink-600)" }}>
             <span>
-              <span style={{ color: "var(--ink-900)", fontWeight: 600 }}>{initiatives.length}</span>{" "}
+              <span style={{ color: "var(--ink-900)", fontWeight: 500 }}>{initiatives.length}</span>{" "}
               ACTIVE
             </span>
             <span>·</span>
             <span>
-              <span style={{ color: "var(--ink-900)", fontWeight: 600 }}>
+              <span style={{ color: "var(--ink-900)", fontWeight: 500 }}>
                 ${initiatives.reduce((a, b) => a + b.value_musd, 0).toFixed(1)}M
               </span>{" "}
               VALUE
             </span>
             <span>·</span>
             <span>
-              <span style={{ color: "var(--ink-900)", fontWeight: 600 }}>
+              <span style={{ color: "var(--ink-900)", fontWeight: 500 }}>
                 ${initiatives.reduce((a, b) => a + b.spend_musd, 0).toFixed(1)}M
               </span>{" "}
               SPEND

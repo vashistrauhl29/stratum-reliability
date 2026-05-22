@@ -98,21 +98,22 @@ export function MetricTile({
       : tone === "mist"
       ? "surface-mist"
       : "surface-paper";
-  let deltaColor = "var(--ink-600)";
+  const isDark = tone === "ink" || tone === "mist";
+  let deltaColor = isDark ? "var(--ink-300)" : "var(--ink-600)";
   if (delta) {
     const goodDir = delta.good ?? "up";
-    if (delta.direction === goodDir) deltaColor = "var(--sage-600)";
-    else if (delta.direction !== "flat") deltaColor = "var(--signal-red)";
+    if (delta.direction === goodDir) deltaColor = isDark ? "var(--sage-300)" : "var(--sage-600)";
+    else if (delta.direction !== "flat") deltaColor = isDark ? "#ef7e6e" : "var(--signal-red)";
   }
   return (
     <div className={`card ${surface} p-5 flex flex-col gap-2`}>
       <Eyebrow>{label}</Eyebrow>
-      <div className={big ? "t-2" : "t-3"} style={{ fontWeight: 600 }}>
+      <div className={big ? "t-2" : "t-3"} style={{ fontWeight: 500 }}>
         {value}
       </div>
       <div className="flex items-center gap-3" style={{ flexWrap: "wrap" }}>
         {delta ? (
-          <span className="mono-sm" style={{ color: deltaColor, fontWeight: 600 }}>
+          <span className="mono-sm" style={{ color: deltaColor, fontWeight: 500 }}>
             {delta.direction === "up" ? "▲" : delta.direction === "down" ? "▼" : "■"} {delta.value}
           </span>
         ) : null}
@@ -196,6 +197,7 @@ export interface TableCol<T> {
   align?: "left" | "right" | "center";
   width?: string;
   mono?: boolean;
+  nowrap?: boolean;
   render?: (row: T) => ReactNode;
 }
 
@@ -266,6 +268,7 @@ export function DataTable<T>({
                         color: "var(--ink-800)",
                         fontFamily: c.mono ? "var(--font-mono)" : "var(--font-display)",
                         fontSize: c.mono ? 12 : 13,
+                        whiteSpace: c.mono || c.nowrap ? "nowrap" : undefined,
                       }}
                     >
                       {val}
@@ -393,7 +396,7 @@ export function StatPill({ label, value, tone }: { label: string; value: string;
       <span className="mono-sm" style={{ color: "var(--ink-500)" }}>
         {label}
       </span>
-      <span className="mono-sm" style={{ color: "var(--ink-900)", fontWeight: 600 }}>
+      <span className="mono-sm" style={{ color: "var(--ink-900)", fontWeight: 500 }}>
         {value}
       </span>
       {tone ? <Chip tone={tone}>{label}</Chip> : null}

@@ -193,7 +193,7 @@ export default function PredictivePage() {
           className="mono-sm"
           style={{
             color: r.delta_days < 0 ? "var(--sage-600)" : "var(--ink-700)",
-            fontWeight: 600,
+            fontWeight: 500,
           }}
         >
           {r.delta_days > 0 ? "+" : ""}
@@ -208,7 +208,7 @@ export default function PredictivePage() {
       width: "180px",
       render: (r) => (
         <div className="flex flex-col gap-1" style={{ alignItems: "flex-end" }}>
-          <span className="mono-sm" style={{ color: "var(--ink-900)", fontWeight: 600 }}>
+          <span className="mono-sm" style={{ color: "var(--ink-900)", fontWeight: 500 }}>
             ${integer(r.savings_kusd_per_yr)}
           </span>
           <div style={{ width: 100 }}>

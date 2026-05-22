@@ -269,7 +269,7 @@ export default function AssetsPage() {
                             gap: 4,
                           }}
                         >
-                          <div style={{ fontSize: 22, fontWeight: 600 }}>{count}</div>
+                          <div style={{ fontSize: 22, fontWeight: 500 }}>{count}</div>
                           <div
                             className="mono-sm"
                             style={{
