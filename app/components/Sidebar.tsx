@@ -53,7 +53,7 @@ export function Sidebar() {
           <div key={g.group} className="flex flex-col gap-1.5">
             <span
               className="eyebrow"
-              style={{ paddingLeft: 4, color: "var(--ink-500)", fontSize: 10 }}
+              style={{ paddingLeft: 4, color: "var(--ink-600)", fontSize: 10 }}
             >
               {g.group}
             </span>
@@ -82,7 +82,7 @@ export function Sidebar() {
                       <span
                         className="mono-sm"
                         style={{
-                          color: isActive ? "var(--sage-200)" : "var(--ink-400)",
+                          color: isActive ? "var(--sage-200)" : "var(--ink-600)",
                           fontSize: 10,
                           letterSpacing: "0.1em",
                         }}
