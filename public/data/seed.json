@@ -1,0 +1,4893 @@
+{
+  "meta": {
+    "siteName": "Stratum Pilot · Gulf Coast Refinery",
+    "refineryCapacity_kbpd": 252,
+    "unitCount": 9,
+    "assetCount": 64,
+    "lastUpdated": "2026-05-22",
+    "domain": "Refining & Chemicals",
+    "region": "USGC"
+  },
+  "kpis": {
+    "mtbf_hrs": 4320,
+    "mtbf_delta_pct": 14.6,
+    "mttr_hrs": 18.4,
+    "mttr_delta_pct": -22.1,
+    "oee_pct": 92.6,
+    "oee_delta_pct": 3.4,
+    "avoidedDowntime_musd": 42.8,
+    "avoidedDowntime_delta_pct": 31.2,
+    "unplannedShutdowns_ytd": 3,
+    "recordableIncidents_ytd": 1,
+    "scope1_kt": 318.5,
+    "scope1_delta_pct": -5.7,
+    "energyIntensity_gjmt": 4.18,
+    "energyIntensity_delta_pct": -3.1,
+    "pdmCoverage_pct": 68,
+    "rcfaClosureRate_pct": 88,
+    "programRoi_x": 4.6
+  },
+  "topLosses": [
+    {
+      "unit": "FCC",
+      "event": "Wet gas compressor surge",
+      "loss_musd": 6.4,
+      "hours_lost": 84,
+      "category": "Mechanical"
+    },
+    {
+      "unit": "CDU",
+      "event": "Crude charge pump seal failure",
+      "loss_musd": 4.1,
+      "hours_lost": 36,
+      "category": "Mechanical"
+    },
+    {
+      "unit": "HCU",
+      "event": "Reactor feed/effluent exchanger fouling",
+      "loss_musd": 3.6,
+      "hours_lost": 168,
+      "category": "Process"
+    },
+    {
+      "unit": "Reformer",
+      "event": "Recycle compressor unplanned shutdown",
+      "loss_musd": 3.2,
+      "hours_lost": 52,
+      "category": "Instrumentation"
+    },
+    {
+      "unit": "FCC",
+      "event": "Slide valve hung up",
+      "loss_musd": 2.8,
+      "hours_lost": 22,
+      "category": "Mechanical"
+    },
+    {
+      "unit": "CDU",
+      "event": "Fired heater tube leak",
+      "loss_musd": 2.6,
+      "hours_lost": 96,
+      "category": "Mechanical"
+    },
+    {
+      "unit": "Alkylation",
+      "event": "Effluent treater plug",
+      "loss_musd": 1.7,
+      "hours_lost": 44,
+      "category": "Process"
+    },
+    {
+      "unit": "HDS",
+      "event": "Make-up gas compressor lube oil",
+      "loss_musd": 1.2,
+      "hours_lost": 18,
+      "category": "Mechanical"
+    }
+  ],
+  "ytdTrend": [
+    {
+      "month": "Jun",
+      "mtbf_hrs": 3251,
+      "mttr_hrs": 28.9,
+      "oee_pct": 85.3
+    },
+    {
+      "month": "Jul",
+      "mtbf_hrs": 3279,
+      "mttr_hrs": 28.3,
+      "oee_pct": 87.1
+    },
+    {
+      "month": "Aug",
+      "mtbf_hrs": 3360,
+      "mttr_hrs": 26.5,
+      "oee_pct": 87.3
+    },
+    {
+      "month": "Sep",
+      "mtbf_hrs": 3480,
+      "mttr_hrs": 25.9,
+      "oee_pct": 87.3
+    },
+    {
+      "month": "Oct",
+      "mtbf_hrs": 3595,
+      "mttr_hrs": 25.4,
+      "oee_pct": 88.2
+    },
+    {
+      "month": "Nov",
+      "mtbf_hrs": 3711,
+      "mttr_hrs": 24.3,
+      "oee_pct": 90.1
+    },
+    {
+      "month": "Dec",
+      "mtbf_hrs": 3804,
+      "mttr_hrs": 24.0,
+      "oee_pct": 88.5
+    },
+    {
+      "month": "Jan",
+      "mtbf_hrs": 3833,
+      "mttr_hrs": 22.5,
+      "oee_pct": 89.4
+    },
+    {
+      "month": "Feb",
+      "mtbf_hrs": 3853,
+      "mttr_hrs": 21.6,
+      "oee_pct": 91.2
+    },
+    {
+      "month": "Mar",
+      "mtbf_hrs": 4078,
+      "mttr_hrs": 21.1,
+      "oee_pct": 91.5
+    },
+    {
+      "month": "Apr",
+      "mtbf_hrs": 3860,
+      "mttr_hrs": 24.7,
+      "oee_pct": 88.4
+    },
+    {
+      "month": "May",
+      "mtbf_hrs": 4279,
+      "mttr_hrs": 18.8,
+      "oee_pct": 92.1
+    }
+  ],
+  "unitHealth": [
+    {
+      "unit": "CDU",
+      "health": 75,
+      "oee_pct": 96,
+      "criticalAssets": 6,
+      "openWorkOrders": 46
+    },
+    {
+      "unit": "VDU",
+      "health": 78,
+      "oee_pct": 93,
+      "criticalAssets": 5,
+      "openWorkOrders": 52
+    },
+    {
+      "unit": "HCU",
+      "health": 65,
+      "oee_pct": 91,
+      "criticalAssets": 5,
+      "openWorkOrders": 55
+    },
+    {
+      "unit": "FCC",
+      "health": 71,
+      "oee_pct": 94,
+      "criticalAssets": 5,
+      "openWorkOrders": 27
+    },
+    {
+      "unit": "Reformer",
+      "health": 77,
+      "oee_pct": 96,
+      "criticalAssets": 3,
+      "openWorkOrders": 9
+    },
+    {
+      "unit": "Alkylation",
+      "health": 75,
+      "oee_pct": 96,
+      "criticalAssets": 1,
+      "openWorkOrders": 35
+    },
+    {
+      "unit": "HDS",
+      "health": 83,
+      "oee_pct": 97,
+      "criticalAssets": 2,
+      "openWorkOrders": 45
+    },
+    {
+      "unit": "Sulfur",
+      "health": 88,
+      "oee_pct": 96,
+      "criticalAssets": 1,
+      "openWorkOrders": 16
+    },
+    {
+      "unit": "Utilities",
+      "health": 89,
+      "oee_pct": 98,
+      "criticalAssets": 0,
+      "openWorkOrders": 30
+    }
+  ],
+  "assets": [
+    {
+      "tag": "P-101",
+      "name": "Pump · Crude charge",
+      "unit": "CDU",
+      "service": "Crude charge",
+      "oem": "Goulds",
+      "installYear": 2010,
+      "consequence": 3,
+      "likelihood": 2,
+      "criticality": "D",
+      "mtbf_hrs": 5654,
+      "mttr_hrs": 14.8,
+      "rul_days": 529,
+      "health": 93,
+      "strategy": "PM",
+      "lastPM": "2025-08-13",
+      "nextPM": "2026-07-28",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-102",
+      "name": "Pump · Reflux",
+      "unit": "CDU",
+      "service": "Reflux",
+      "oem": "KSB",
+      "installYear": 2010,
+      "consequence": 2,
+      "likelihood": 2,
+      "criticality": "D",
+      "mtbf_hrs": 6477,
+      "mttr_hrs": 12.7,
+      "rul_days": 414,
+      "health": 82,
+      "strategy": "PM",
+      "lastPM": "2025-07-22",
+      "nextPM": "2027-01-07",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-103",
+      "name": "Pump · Slurry transfer",
+      "unit": "CDU",
+      "service": "Slurry transfer",
+      "oem": "KSB",
+      "installYear": 2010,
+      "consequence": 1,
+      "likelihood": 4,
+      "criticality": "D",
+      "mtbf_hrs": 6107,
+      "mttr_hrs": 16.6,
+      "rul_days": 470,
+      "health": 75,
+      "strategy": "PM",
+      "lastPM": "2025-08-24",
+      "nextPM": "2027-01-17",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-104",
+      "name": "Pump · Reflux",
+      "unit": "CDU",
+      "service": "Reflux",
+      "oem": "Flowserve",
+      "installYear": 2010,
+      "consequence": 5,
+      "likelihood": 3,
+      "criticality": "B",
+      "mtbf_hrs": 5778,
+      "mttr_hrs": 21.6,
+      "rul_days": 45,
+      "health": 84,
+      "strategy": "PdM",
+      "lastPM": "2026-03-22",
+      "nextPM": "2026-08-01",
+      "failureCode": "MS-FAIL",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-105",
+      "name": "Pump · Hot oil circ.",
+      "unit": "CDU",
+      "service": "Hot oil circ.",
+      "oem": "Flowserve",
+      "installYear": 2018,
+      "consequence": 3,
+      "likelihood": 1,
+      "criticality": "E",
+      "mtbf_hrs": 4177,
+      "mttr_hrs": 58.3,
+      "rul_days": 689,
+      "health": 72,
+      "strategy": "RTF",
+      "lastPM": "2025-08-24",
+      "nextPM": "2026-11-13",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-106",
+      "name": "Pump · Reflux",
+      "unit": "CDU",
+      "service": "Reflux",
+      "oem": "Ruhrpumpen",
+      "installYear": 2002,
+      "consequence": 3,
+      "likelihood": 4,
+      "criticality": "B",
+      "mtbf_hrs": 3717,
+      "mttr_hrs": 11.0,
+      "rul_days": 109,
+      "health": 74,
+      "strategy": "PdM",
+      "lastPM": "2025-11-05",
+      "nextPM": "2026-12-05",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "E-107",
+      "name": "Exchanger · Feed/effluent",
+      "unit": "CDU",
+      "service": "Feed/effluent",
+      "oem": "Kelvion",
+      "installYear": 2002,
+      "consequence": 3,
+      "likelihood": 4,
+      "criticality": "B",
+      "mtbf_hrs": 5249,
+      "mttr_hrs": 12.0,
+      "rul_days": 89,
+      "health": 65,
+      "strategy": "PdM",
+      "lastPM": "2026-03-18",
+      "nextPM": "2026-11-02",
+      "failureCode": "MISALIGN",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "E-108",
+      "name": "Exchanger · Overhead condenser",
+      "unit": "CDU",
+      "service": "Overhead condenser",
+      "oem": "Alfa Laval",
+      "installYear": 2018,
+      "consequence": 4,
+      "likelihood": 2,
+      "criticality": "C",
+      "mtbf_hrs": 7502,
+      "mttr_hrs": 34.3,
+      "rul_days": 186,
+      "health": 80,
+      "strategy": "CBM",
+      "lastPM": "2025-10-26",
+      "nextPM": "2026-12-09",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "E-109",
+      "name": "Exchanger · Reboiler",
+      "unit": "CDU",
+      "service": "Reboiler",
+      "oem": "API Heat Transfer",
+      "installYear": 1994,
+      "consequence": 3,
+      "likelihood": 4,
+      "criticality": "B",
+      "mtbf_hrs": 3963,
+      "mttr_hrs": 9.0,
+      "rul_days": 54,
+      "health": 70,
+      "strategy": "PdM",
+      "lastPM": "2025-10-10",
+      "nextPM": "2027-02-16",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "E-110",
+      "name": "Exchanger · Reboiler",
+      "unit": "CDU",
+      "service": "Reboiler",
+      "oem": "Kelvion",
+      "installYear": 2018,
+      "consequence": 1,
+      "likelihood": 3,
+      "criticality": "E",
+      "mtbf_hrs": 7418,
+      "mttr_hrs": 8.9,
+      "rul_days": 792,
+      "health": 98,
+      "strategy": "RTF",
+      "lastPM": "2025-08-24",
+      "nextPM": "2026-12-26",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "C-111",
+      "name": "Column · Splitter",
+      "unit": "CDU",
+      "service": "Splitter",
+      "oem": "Koch-Glitsch",
+      "installYear": 2018,
+      "consequence": 4,
+      "likelihood": 3,
+      "criticality": "B",
+      "mtbf_hrs": 5753,
+      "mttr_hrs": 16.5,
+      "rul_days": 76,
+      "health": 57,
+      "strategy": "PdM",
+      "lastPM": "2025-09-29",
+      "nextPM": "2027-02-06",
+      "failureCode": "BRG-WEAR",
+      "class": "Column"
+    },
+    {
+      "tag": "C-112",
+      "name": "Column · Splitter",
+      "unit": "CDU",
+      "service": "Splitter",
+      "oem": "Sulzer",
+      "installYear": 2018,
+      "consequence": 4,
+      "likelihood": 2,
+      "criticality": "C",
+      "mtbf_hrs": 6019,
+      "mttr_hrs": 15.6,
+      "rul_days": 210,
+      "health": 79,
+      "strategy": "CBM",
+      "lastPM": "2026-02-25",
+      "nextPM": "2026-07-01",
+      "failureCode": "NONE",
+      "class": "Column"
+    },
+    {
+      "tag": "H-113",
+      "name": "FiredHeater · Vacuum heater",
+      "unit": "CDU",
+      "service": "Vacuum heater",
+      "oem": "Born Heaters",
+      "installYear": 2014,
+      "consequence": 4,
+      "likelihood": 3,
+      "criticality": "B",
+      "mtbf_hrs": 5337,
+      "mttr_hrs": 21.0,
+      "rul_days": 87,
+      "health": 66,
+      "strategy": "PdM",
+      "lastPM": "2026-03-11",
+      "nextPM": "2027-01-11",
+      "failureCode": "VAL-STICK",
+      "class": "FiredHeater"
+    },
+    {
+      "tag": "D-114",
+      "name": "Drum · Reflux drum",
+      "unit": "CDU",
+      "service": "Reflux drum",
+      "oem": "TechnipFMC",
+      "installYear": 2014,
+      "consequence": 2,
+      "likelihood": 4,
+      "criticality": "C",
+      "mtbf_hrs": 4673,
+      "mttr_hrs": 21.4,
+      "rul_days": 264,
+      "health": 61,
+      "strategy": "CBM",
+      "lastPM": "2025-09-11",
+      "nextPM": "2027-02-01",
+      "failureCode": "NONE",
+      "class": "Drum"
+    },
+    {
+      "tag": "P-201",
+      "name": "Pump · Boiler feedwater",
+      "unit": "VDU",
+      "service": "Boiler feedwater",
+      "oem": "KSB",
+      "installYear": 2002,
+      "consequence": 4,
+      "likelihood": 5,
+      "criticality": "A",
+      "mtbf_hrs": 3473,
+      "mttr_hrs": 49.5,
+      "rul_days": 36,
+      "health": 70,
+      "strategy": "PdM",
+      "lastPM": "2025-07-20",
+      "nextPM": "2026-12-28",
+      "failureCode": "FOULING",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-202",
+      "name": "Pump · Cooling water",
+      "unit": "VDU",
+      "service": "Cooling water",
+      "oem": "KSB",
+      "installYear": 2014,
+      "consequence": 4,
+      "likelihood": 3,
+      "criticality": "B",
+      "mtbf_hrs": 2992,
+      "mttr_hrs": 12.7,
+      "rul_days": 92,
+      "health": 68,
+      "strategy": "PdM",
+      "lastPM": "2025-08-30",
+      "nextPM": "2026-12-28",
+      "failureCode": "FOULING",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-203",
+      "name": "Pump · Slurry transfer",
+      "unit": "VDU",
+      "service": "Slurry transfer",
+      "oem": "Goulds",
+      "installYear": 1994,
+      "consequence": 3,
+      "likelihood": 5,
+      "criticality": "B",
+      "mtbf_hrs": 3472,
+      "mttr_hrs": 8.1,
+      "rul_days": 95,
+      "health": 63,
+      "strategy": "PdM",
+      "lastPM": "2026-04-16",
+      "nextPM": "2026-08-21",
+      "failureCode": "OVERHT",
+      "class": "Pump"
+    },
+    {
+      "tag": "E-204",
+      "name": "Exchanger · Reboiler",
+      "unit": "VDU",
+      "service": "Reboiler",
+      "oem": "Kelvion",
+      "installYear": 2006,
+      "consequence": 2,
+      "likelihood": 2,
+      "criticality": "D",
+      "mtbf_hrs": 6659,
+      "mttr_hrs": 20.7,
+      "rul_days": 398,
+      "health": 100,
+      "strategy": "PM",
+      "lastPM": "2025-10-30",
+      "nextPM": "2026-09-16",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "E-205",
+      "name": "Exchanger · Overhead condenser",
+      "unit": "VDU",
+      "service": "Overhead condenser",
+      "oem": "Kelvion",
+      "installYear": 2006,
+      "consequence": 1,
+      "likelihood": 4,
+      "criticality": "D",
+      "mtbf_hrs": 3792,
+      "mttr_hrs": 9.7,
+      "rul_days": 331,
+      "health": 100,
+      "strategy": "PM",
+      "lastPM": "2025-09-06",
+      "nextPM": "2027-02-22",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "E-206",
+      "name": "Exchanger · Reboiler",
+      "unit": "VDU",
+      "service": "Reboiler",
+      "oem": "API Heat Transfer",
+      "installYear": 2010,
+      "consequence": 1,
+      "likelihood": 3,
+      "criticality": "E",
+      "mtbf_hrs": 4101,
+      "mttr_hrs": 18.5,
+      "rul_days": 872,
+      "health": 94,
+      "strategy": "RTF",
+      "lastPM": "2026-04-15",
+      "nextPM": "2026-11-01",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "C-207",
+      "name": "Column · Side stripper",
+      "unit": "VDU",
+      "service": "Side stripper",
+      "oem": "Koch-Glitsch",
+      "installYear": 2018,
+      "consequence": 4,
+      "likelihood": 4,
+      "criticality": "B",
+      "mtbf_hrs": 4132,
+      "mttr_hrs": 17.9,
+      "rul_days": 105,
+      "health": 73,
+      "strategy": "PdM",
+      "lastPM": "2026-03-13",
+      "nextPM": "2027-01-16",
+      "failureCode": "VIB-LOOSE",
+      "class": "Column"
+    },
+    {
+      "tag": "H-208",
+      "name": "FiredHeater · Charge heater",
+      "unit": "VDU",
+      "service": "Charge heater",
+      "oem": "Foster Wheeler",
+      "installYear": 1998,
+      "consequence": 3,
+      "likelihood": 5,
+      "criticality": "B",
+      "mtbf_hrs": 4576,
+      "mttr_hrs": 13.9,
+      "rul_days": 97,
+      "health": 63,
+      "strategy": "PdM",
+      "lastPM": "2025-09-27",
+      "nextPM": "2027-02-06",
+      "failureCode": "NONE",
+      "class": "FiredHeater"
+    },
+    {
+      "tag": "K-301",
+      "name": "Compressor · Make-up H2",
+      "unit": "HCU",
+      "service": "Make-up H2",
+      "oem": "GE Oil & Gas",
+      "installYear": 2002,
+      "consequence": 2,
+      "likelihood": 5,
+      "criticality": "C",
+      "mtbf_hrs": 5211,
+      "mttr_hrs": 25.4,
+      "rul_days": 271,
+      "health": 64,
+      "strategy": "CBM",
+      "lastPM": "2026-03-14",
+      "nextPM": "2026-09-13",
+      "failureCode": "NONE",
+      "class": "Compressor"
+    },
+    {
+      "tag": "K-302",
+      "name": "Compressor · Reactor effluent",
+      "unit": "HCU",
+      "service": "Reactor effluent",
+      "oem": "Atlas Copco",
+      "installYear": 2006,
+      "consequence": 4,
+      "likelihood": 3,
+      "criticality": "B",
+      "mtbf_hrs": 5843,
+      "mttr_hrs": 21.6,
+      "rul_days": 80,
+      "health": 53,
+      "strategy": "PdM",
+      "lastPM": "2026-04-25",
+      "nextPM": "2026-07-23",
+      "failureCode": "OVERHT",
+      "class": "Compressor"
+    },
+    {
+      "tag": "P-303",
+      "name": "Pump · Cooling water",
+      "unit": "HCU",
+      "service": "Cooling water",
+      "oem": "Flowserve",
+      "installYear": 2010,
+      "consequence": 3,
+      "likelihood": 3,
+      "criticality": "C",
+      "mtbf_hrs": 4141,
+      "mttr_hrs": 18.7,
+      "rul_days": 219,
+      "health": 85,
+      "strategy": "CBM",
+      "lastPM": "2026-01-21",
+      "nextPM": "2026-10-10",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-304",
+      "name": "Pump · Crude charge",
+      "unit": "HCU",
+      "service": "Crude charge",
+      "oem": "KSB",
+      "installYear": 1994,
+      "consequence": 4,
+      "likelihood": 4,
+      "criticality": "B",
+      "mtbf_hrs": 4117,
+      "mttr_hrs": 18.5,
+      "rul_days": 95,
+      "health": 67,
+      "strategy": "PdM",
+      "lastPM": "2025-07-27",
+      "nextPM": "2026-10-21",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-305",
+      "name": "Pump · Bottoms",
+      "unit": "HCU",
+      "service": "Bottoms",
+      "oem": "Sulzer",
+      "installYear": 1994,
+      "consequence": 4,
+      "likelihood": 5,
+      "criticality": "A",
+      "mtbf_hrs": 2488,
+      "mttr_hrs": 16.1,
+      "rul_days": 34,
+      "health": 53,
+      "strategy": "PdM",
+      "lastPM": "2025-11-23",
+      "nextPM": "2027-02-12",
+      "failureCode": "MISALIGN",
+      "class": "Pump"
+    },
+    {
+      "tag": "E-306",
+      "name": "Exchanger · Crude preheat",
+      "unit": "HCU",
+      "service": "Crude preheat",
+      "oem": "API Heat Transfer",
+      "installYear": 2010,
+      "consequence": 1,
+      "likelihood": 1,
+      "criticality": "E",
+      "mtbf_hrs": 4505,
+      "mttr_hrs": 12.3,
+      "rul_days": 757,
+      "health": 87,
+      "strategy": "RTF",
+      "lastPM": "2026-02-24",
+      "nextPM": "2027-02-19",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "E-307",
+      "name": "Exchanger · Overhead condenser",
+      "unit": "HCU",
+      "service": "Overhead condenser",
+      "oem": "Alfa Laval",
+      "installYear": 2006,
+      "consequence": 3,
+      "likelihood": 5,
+      "criticality": "B",
+      "mtbf_hrs": 3685,
+      "mttr_hrs": 11.6,
+      "rul_days": 111,
+      "health": 54,
+      "strategy": "PdM",
+      "lastPM": "2026-02-10",
+      "nextPM": "2026-08-14",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "E-308",
+      "name": "Exchanger · Overhead condenser",
+      "unit": "HCU",
+      "service": "Overhead condenser",
+      "oem": "Kelvion",
+      "installYear": 2006,
+      "consequence": 4,
+      "likelihood": 5,
+      "criticality": "A",
+      "mtbf_hrs": 4304,
+      "mttr_hrs": 16.0,
+      "rul_days": 37,
+      "health": 49,
+      "strategy": "PdM",
+      "lastPM": "2025-10-15",
+      "nextPM": "2026-08-21",
+      "failureCode": "CAVITATION",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "H-309",
+      "name": "FiredHeater · Charge heater",
+      "unit": "HCU",
+      "service": "Charge heater",
+      "oem": "John Zink",
+      "installYear": 1994,
+      "consequence": 5,
+      "likelihood": 2,
+      "criticality": "C",
+      "mtbf_hrs": 4895,
+      "mttr_hrs": 12.7,
+      "rul_days": 300,
+      "health": 79,
+      "strategy": "CBM",
+      "lastPM": "2025-10-15",
+      "nextPM": "2026-07-13",
+      "failureCode": "NONE",
+      "class": "FiredHeater"
+    },
+    {
+      "tag": "K-401",
+      "name": "Compressor · Recycle gas",
+      "unit": "FCC",
+      "service": "Recycle gas",
+      "oem": "MAN",
+      "installYear": 2014,
+      "consequence": 2,
+      "likelihood": 4,
+      "criticality": "C",
+      "mtbf_hrs": 5738,
+      "mttr_hrs": 28.9,
+      "rul_days": 152,
+      "health": 90,
+      "strategy": "CBM",
+      "lastPM": "2025-11-03",
+      "nextPM": "2026-06-19",
+      "failureCode": "NONE",
+      "class": "Compressor"
+    },
+    {
+      "tag": "P-402",
+      "name": "Pump · Crude charge",
+      "unit": "FCC",
+      "service": "Crude charge",
+      "oem": "KSB",
+      "installYear": 2006,
+      "consequence": 4,
+      "likelihood": 3,
+      "criticality": "B",
+      "mtbf_hrs": 3284,
+      "mttr_hrs": 10.9,
+      "rul_days": 107,
+      "health": 73,
+      "strategy": "PdM",
+      "lastPM": "2025-11-16",
+      "nextPM": "2026-11-08",
+      "failureCode": "MS-FAIL",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-403",
+      "name": "Pump · Hot oil circ.",
+      "unit": "FCC",
+      "service": "Hot oil circ.",
+      "oem": "Ruhrpumpen",
+      "installYear": 2010,
+      "consequence": 2,
+      "likelihood": 4,
+      "criticality": "C",
+      "mtbf_hrs": 8846,
+      "mttr_hrs": 12.9,
+      "rul_days": 267,
+      "health": 73,
+      "strategy": "CBM",
+      "lastPM": "2026-02-04",
+      "nextPM": "2026-08-23",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-404",
+      "name": "Pump · Cooling water",
+      "unit": "FCC",
+      "service": "Cooling water",
+      "oem": "KSB",
+      "installYear": 1998,
+      "consequence": 3,
+      "likelihood": 4,
+      "criticality": "B",
+      "mtbf_hrs": 5641,
+      "mttr_hrs": 5.3,
+      "rul_days": 72,
+      "health": 35,
+      "strategy": "PdM",
+      "lastPM": "2025-09-22",
+      "nextPM": "2026-11-25",
+      "failureCode": "CAVITATION",
+      "class": "Pump"
+    },
+    {
+      "tag": "E-405",
+      "name": "Exchanger · Feed/effluent",
+      "unit": "FCC",
+      "service": "Feed/effluent",
+      "oem": "Kelvion",
+      "installYear": 2006,
+      "consequence": 3,
+      "likelihood": 5,
+      "criticality": "B",
+      "mtbf_hrs": 9480,
+      "mttr_hrs": 5.6,
+      "rul_days": 90,
+      "health": 49,
+      "strategy": "PdM",
+      "lastPM": "2026-04-15",
+      "nextPM": "2026-09-14",
+      "failureCode": "MISALIGN",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "E-406",
+      "name": "Exchanger · Feed/effluent",
+      "unit": "FCC",
+      "service": "Feed/effluent",
+      "oem": "Kelvion",
+      "installYear": 2010,
+      "consequence": 1,
+      "likelihood": 3,
+      "criticality": "E",
+      "mtbf_hrs": 2736,
+      "mttr_hrs": 41.4,
+      "rul_days": 527,
+      "health": 78,
+      "strategy": "RTF",
+      "lastPM": "2026-04-08",
+      "nextPM": "2027-01-23",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "E-407",
+      "name": "Exchanger · Crude preheat",
+      "unit": "FCC",
+      "service": "Crude preheat",
+      "oem": "API Heat Transfer",
+      "installYear": 2014,
+      "consequence": 2,
+      "likelihood": 3,
+      "criticality": "D",
+      "mtbf_hrs": 4952,
+      "mttr_hrs": 8.2,
+      "rul_days": 437,
+      "health": 93,
+      "strategy": "PM",
+      "lastPM": "2026-04-22",
+      "nextPM": "2026-08-11",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "C-408",
+      "name": "Column · Splitter",
+      "unit": "FCC",
+      "service": "Splitter",
+      "oem": "Sulzer",
+      "installYear": 2018,
+      "consequence": 4,
+      "likelihood": 3,
+      "criticality": "B",
+      "mtbf_hrs": 7506,
+      "mttr_hrs": 7.2,
+      "rul_days": 111,
+      "health": 74,
+      "strategy": "PdM",
+      "lastPM": "2025-08-11",
+      "nextPM": "2026-08-15",
+      "failureCode": "MISALIGN",
+      "class": "Column"
+    },
+    {
+      "tag": "V-409",
+      "name": "Valve · Pressure control",
+      "unit": "FCC",
+      "service": "Pressure control",
+      "oem": "Flowserve",
+      "installYear": 2006,
+      "consequence": 3,
+      "likelihood": 4,
+      "criticality": "B",
+      "mtbf_hrs": 7589,
+      "mttr_hrs": 22.7,
+      "rul_days": 72,
+      "health": 77,
+      "strategy": "PdM",
+      "lastPM": "2025-08-03",
+      "nextPM": "2027-01-04",
+      "failureCode": "NONE",
+      "class": "Valve"
+    },
+    {
+      "tag": "K-501",
+      "name": "Compressor · Reactor effluent",
+      "unit": "Reformer",
+      "service": "Reactor effluent",
+      "oem": "MAN",
+      "installYear": 1998,
+      "consequence": 3,
+      "likelihood": 5,
+      "criticality": "B",
+      "mtbf_hrs": 5868,
+      "mttr_hrs": 9.1,
+      "rul_days": 72,
+      "health": 69,
+      "strategy": "PdM",
+      "lastPM": "2025-11-07",
+      "nextPM": "2026-09-03",
+      "failureCode": "VAL-STICK",
+      "class": "Compressor"
+    },
+    {
+      "tag": "P-502",
+      "name": "Pump · Slurry transfer",
+      "unit": "Reformer",
+      "service": "Slurry transfer",
+      "oem": "Ruhrpumpen",
+      "installYear": 2002,
+      "consequence": 4,
+      "likelihood": 2,
+      "criticality": "C",
+      "mtbf_hrs": 4199,
+      "mttr_hrs": 25.2,
+      "rul_days": 205,
+      "health": 99,
+      "strategy": "CBM",
+      "lastPM": "2025-09-05",
+      "nextPM": "2026-09-04",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-503",
+      "name": "Pump · Bottoms",
+      "unit": "Reformer",
+      "service": "Bottoms",
+      "oem": "KSB",
+      "installYear": 2006,
+      "consequence": 3,
+      "likelihood": 5,
+      "criticality": "B",
+      "mtbf_hrs": 3609,
+      "mttr_hrs": 37.0,
+      "rul_days": 102,
+      "health": 68,
+      "strategy": "PdM",
+      "lastPM": "2025-09-17",
+      "nextPM": "2026-08-06",
+      "failureCode": "VIB-LOOSE",
+      "class": "Pump"
+    },
+    {
+      "tag": "E-504",
+      "name": "Exchanger · Overhead condenser",
+      "unit": "Reformer",
+      "service": "Overhead condenser",
+      "oem": "Alfa Laval",
+      "installYear": 2018,
+      "consequence": 3,
+      "likelihood": 3,
+      "criticality": "C",
+      "mtbf_hrs": 9307,
+      "mttr_hrs": 14.5,
+      "rul_days": 211,
+      "health": 76,
+      "strategy": "CBM",
+      "lastPM": "2026-01-13",
+      "nextPM": "2026-10-02",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "E-505",
+      "name": "Exchanger · Feed/effluent",
+      "unit": "Reformer",
+      "service": "Feed/effluent",
+      "oem": "Alfa Laval",
+      "installYear": 2006,
+      "consequence": 2,
+      "likelihood": 4,
+      "criticality": "C",
+      "mtbf_hrs": 2191,
+      "mttr_hrs": 26.6,
+      "rul_days": 184,
+      "health": 72,
+      "strategy": "CBM",
+      "lastPM": "2025-11-14",
+      "nextPM": "2026-12-31",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "H-506",
+      "name": "FiredHeater · Vacuum heater",
+      "unit": "Reformer",
+      "service": "Vacuum heater",
+      "oem": "Born Heaters",
+      "installYear": 1998,
+      "consequence": 3,
+      "likelihood": 5,
+      "criticality": "B",
+      "mtbf_hrs": 1941,
+      "mttr_hrs": 7.6,
+      "rul_days": 129,
+      "health": 80,
+      "strategy": "PdM",
+      "lastPM": "2026-04-19",
+      "nextPM": "2026-12-03",
+      "failureCode": "NONE",
+      "class": "FiredHeater"
+    },
+    {
+      "tag": "P-601",
+      "name": "Pump · Bottoms",
+      "unit": "Alkylation",
+      "service": "Bottoms",
+      "oem": "KSB",
+      "installYear": 2014,
+      "consequence": 4,
+      "likelihood": 3,
+      "criticality": "B",
+      "mtbf_hrs": 8737,
+      "mttr_hrs": 13.7,
+      "rul_days": 83,
+      "health": 42,
+      "strategy": "PdM",
+      "lastPM": "2025-07-13",
+      "nextPM": "2026-09-24",
+      "failureCode": "FOULING",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-602",
+      "name": "Pump · Cooling water",
+      "unit": "Alkylation",
+      "service": "Cooling water",
+      "oem": "KSB",
+      "installYear": 2014,
+      "consequence": 2,
+      "likelihood": 3,
+      "criticality": "D",
+      "mtbf_hrs": 1833,
+      "mttr_hrs": 9.4,
+      "rul_days": 400,
+      "health": 76,
+      "strategy": "PM",
+      "lastPM": "2026-01-13",
+      "nextPM": "2026-11-03",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "E-603",
+      "name": "Exchanger · Overhead condenser",
+      "unit": "Alkylation",
+      "service": "Overhead condenser",
+      "oem": "Kelvion",
+      "installYear": 2010,
+      "consequence": 2,
+      "likelihood": 3,
+      "criticality": "D",
+      "mtbf_hrs": 5726,
+      "mttr_hrs": 27.4,
+      "rul_days": 450,
+      "health": 73,
+      "strategy": "PM",
+      "lastPM": "2026-02-24",
+      "nextPM": "2026-07-27",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "E-604",
+      "name": "Exchanger · Overhead condenser",
+      "unit": "Alkylation",
+      "service": "Overhead condenser",
+      "oem": "Alfa Laval",
+      "installYear": 2006,
+      "consequence": 2,
+      "likelihood": 3,
+      "criticality": "D",
+      "mtbf_hrs": 2365,
+      "mttr_hrs": 13.6,
+      "rul_days": 457,
+      "health": 95,
+      "strategy": "PM",
+      "lastPM": "2026-02-04",
+      "nextPM": "2026-07-30",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "C-605",
+      "name": "Column · Splitter",
+      "unit": "Alkylation",
+      "service": "Splitter",
+      "oem": "Sulzer",
+      "installYear": 2018,
+      "consequence": 1,
+      "likelihood": 3,
+      "criticality": "E",
+      "mtbf_hrs": 7847,
+      "mttr_hrs": 10.8,
+      "rul_days": 725,
+      "health": 91,
+      "strategy": "RTF",
+      "lastPM": "2025-11-01",
+      "nextPM": "2026-09-08",
+      "failureCode": "NONE",
+      "class": "Column"
+    },
+    {
+      "tag": "K-701",
+      "name": "Compressor · Recycle gas",
+      "unit": "HDS",
+      "service": "Recycle gas",
+      "oem": "MAN",
+      "installYear": 2002,
+      "consequence": 3,
+      "likelihood": 5,
+      "criticality": "B",
+      "mtbf_hrs": 5327,
+      "mttr_hrs": 7.9,
+      "rul_days": 73,
+      "health": 67,
+      "strategy": "PdM",
+      "lastPM": "2026-03-31",
+      "nextPM": "2026-11-02",
+      "failureCode": "NONE",
+      "class": "Compressor"
+    },
+    {
+      "tag": "P-702",
+      "name": "Pump · Reflux",
+      "unit": "HDS",
+      "service": "Reflux",
+      "oem": "Goulds",
+      "installYear": 2002,
+      "consequence": 1,
+      "likelihood": 4,
+      "criticality": "D",
+      "mtbf_hrs": 5204,
+      "mttr_hrs": 19.5,
+      "rul_days": 392,
+      "health": 91,
+      "strategy": "PM",
+      "lastPM": "2026-03-31",
+      "nextPM": "2026-06-13",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-703",
+      "name": "Pump · Hot oil circ.",
+      "unit": "HDS",
+      "service": "Hot oil circ.",
+      "oem": "Goulds",
+      "installYear": 2006,
+      "consequence": 2,
+      "likelihood": 3,
+      "criticality": "D",
+      "mtbf_hrs": 7684,
+      "mttr_hrs": 11.4,
+      "rul_days": 448,
+      "health": 100,
+      "strategy": "PM",
+      "lastPM": "2026-04-25",
+      "nextPM": "2026-07-05",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "E-704",
+      "name": "Exchanger · Feed/effluent",
+      "unit": "HDS",
+      "service": "Feed/effluent",
+      "oem": "Alfa Laval",
+      "installYear": 1994,
+      "consequence": 3,
+      "likelihood": 5,
+      "criticality": "B",
+      "mtbf_hrs": 3774,
+      "mttr_hrs": 7.0,
+      "rul_days": 85,
+      "health": 58,
+      "strategy": "PdM",
+      "lastPM": "2025-11-25",
+      "nextPM": "2026-08-07",
+      "failureCode": "VIB-LOOSE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "E-705",
+      "name": "Exchanger · Overhead condenser",
+      "unit": "HDS",
+      "service": "Overhead condenser",
+      "oem": "API Heat Transfer",
+      "installYear": 2018,
+      "consequence": 2,
+      "likelihood": 3,
+      "criticality": "D",
+      "mtbf_hrs": 4686,
+      "mttr_hrs": 6.0,
+      "rul_days": 447,
+      "health": 100,
+      "strategy": "PM",
+      "lastPM": "2025-09-11",
+      "nextPM": "2026-06-25",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "P-801",
+      "name": "Pump · Hot oil circ.",
+      "unit": "Sulfur",
+      "service": "Hot oil circ.",
+      "oem": "Goulds",
+      "installYear": 2010,
+      "consequence": 3,
+      "likelihood": 4,
+      "criticality": "B",
+      "mtbf_hrs": 6886,
+      "mttr_hrs": 10.2,
+      "rul_days": 82,
+      "health": 91,
+      "strategy": "PdM",
+      "lastPM": "2026-01-12",
+      "nextPM": "2027-01-28",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "E-802",
+      "name": "Exchanger · Feed/effluent",
+      "unit": "Sulfur",
+      "service": "Feed/effluent",
+      "oem": "Kelvion",
+      "installYear": 2002,
+      "consequence": 2,
+      "likelihood": 5,
+      "criticality": "C",
+      "mtbf_hrs": 5222,
+      "mttr_hrs": 20.2,
+      "rul_days": 253,
+      "health": 86,
+      "strategy": "CBM",
+      "lastPM": "2025-08-19",
+      "nextPM": "2026-10-12",
+      "failureCode": "NONE",
+      "class": "Exchanger"
+    },
+    {
+      "tag": "P-901",
+      "name": "Pump · Hot oil circ.",
+      "unit": "Utilities",
+      "service": "Hot oil circ.",
+      "oem": "Goulds",
+      "installYear": 2018,
+      "consequence": 1,
+      "likelihood": 3,
+      "criticality": "E",
+      "mtbf_hrs": 13370,
+      "mttr_hrs": 15.0,
+      "rul_days": 884,
+      "health": 89,
+      "strategy": "RTF",
+      "lastPM": "2025-11-01",
+      "nextPM": "2026-07-05",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-902",
+      "name": "Pump · Boiler feedwater",
+      "unit": "Utilities",
+      "service": "Boiler feedwater",
+      "oem": "Ruhrpumpen",
+      "installYear": 1994,
+      "consequence": 1,
+      "likelihood": 3,
+      "criticality": "E",
+      "mtbf_hrs": 2510,
+      "mttr_hrs": 6.0,
+      "rul_days": 680,
+      "health": 81,
+      "strategy": "RTF",
+      "lastPM": "2025-12-09",
+      "nextPM": "2026-11-22",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "P-903",
+      "name": "Pump · Bottoms",
+      "unit": "Utilities",
+      "service": "Bottoms",
+      "oem": "Flowserve",
+      "installYear": 2002,
+      "consequence": 1,
+      "likelihood": 3,
+      "criticality": "E",
+      "mtbf_hrs": 3788,
+      "mttr_hrs": 19.3,
+      "rul_days": 790,
+      "health": 91,
+      "strategy": "RTF",
+      "lastPM": "2025-10-01",
+      "nextPM": "2026-11-16",
+      "failureCode": "NONE",
+      "class": "Pump"
+    },
+    {
+      "tag": "M-904",
+      "name": "Motor · Booster",
+      "unit": "Utilities",
+      "service": "Booster",
+      "oem": "WEG",
+      "installYear": 2010,
+      "consequence": 2,
+      "likelihood": 3,
+      "criticality": "D",
+      "mtbf_hrs": 5541,
+      "mttr_hrs": 9.0,
+      "rul_days": 368,
+      "health": 89,
+      "strategy": "PM",
+      "lastPM": "2025-11-08",
+      "nextPM": "2026-09-15",
+      "failureCode": "NONE",
+      "class": "Motor"
+    },
+    {
+      "tag": "M-905",
+      "name": "Motor · Booster",
+      "unit": "Utilities",
+      "service": "Booster",
+      "oem": "WEG",
+      "installYear": 2014,
+      "consequence": 1,
+      "likelihood": 5,
+      "criticality": "D",
+      "mtbf_hrs": 6450,
+      "mttr_hrs": 21.2,
+      "rul_days": 409,
+      "health": 95,
+      "strategy": "PM",
+      "lastPM": "2026-03-06",
+      "nextPM": "2026-08-28",
+      "failureCode": "NONE",
+      "class": "Motor"
+    },
+    {
+      "tag": "T-906",
+      "name": "Turbine · Steam turbine",
+      "unit": "Utilities",
+      "service": "Steam turbine",
+      "oem": "Siemens",
+      "installYear": 1994,
+      "consequence": 3,
+      "likelihood": 3,
+      "criticality": "C",
+      "mtbf_hrs": 8665,
+      "mttr_hrs": 7.2,
+      "rul_days": 243,
+      "health": 90,
+      "strategy": "CBM",
+      "lastPM": "2026-02-27",
+      "nextPM": "2026-12-04",
+      "failureCode": "NONE",
+      "class": "Turbine"
+    }
+  ],
+  "criticalityMatrix": [
+    {
+      "consequence": 1,
+      "likelihood": 1,
+      "count": 1,
+      "tags": [
+        "E-306"
+      ],
+      "band": "Low"
+    },
+    {
+      "consequence": 1,
+      "likelihood": 2,
+      "count": 0,
+      "tags": [],
+      "band": "Low"
+    },
+    {
+      "consequence": 1,
+      "likelihood": 3,
+      "count": 7,
+      "tags": [
+        "E-110",
+        "E-206",
+        "E-406",
+        "C-605",
+        "P-901",
+        "P-902",
+        "P-903"
+      ],
+      "band": "Low"
+    },
+    {
+      "consequence": 1,
+      "likelihood": 4,
+      "count": 3,
+      "tags": [
+        "P-103",
+        "E-205",
+        "P-702"
+      ],
+      "band": "Moderate"
+    },
+    {
+      "consequence": 1,
+      "likelihood": 5,
+      "count": 1,
+      "tags": [
+        "M-905"
+      ],
+      "band": "Moderate"
+    },
+    {
+      "consequence": 2,
+      "likelihood": 1,
+      "count": 0,
+      "tags": [],
+      "band": "Low"
+    },
+    {
+      "consequence": 2,
+      "likelihood": 2,
+      "count": 2,
+      "tags": [
+        "P-102",
+        "E-204"
+      ],
+      "band": "Moderate"
+    },
+    {
+      "consequence": 2,
+      "likelihood": 3,
+      "count": 7,
+      "tags": [
+        "E-407",
+        "P-602",
+        "E-603",
+        "E-604",
+        "P-703",
+        "E-705",
+        "M-904"
+      ],
+      "band": "Moderate"
+    },
+    {
+      "consequence": 2,
+      "likelihood": 4,
+      "count": 4,
+      "tags": [
+        "D-114",
+        "K-401",
+        "P-403",
+        "E-505"
+      ],
+      "band": "Moderate"
+    },
+    {
+      "consequence": 2,
+      "likelihood": 5,
+      "count": 2,
+      "tags": [
+        "K-301",
+        "E-802"
+      ],
+      "band": "High"
+    },
+    {
+      "consequence": 3,
+      "likelihood": 1,
+      "count": 1,
+      "tags": [
+        "P-105"
+      ],
+      "band": "Low"
+    },
+    {
+      "consequence": 3,
+      "likelihood": 2,
+      "count": 1,
+      "tags": [
+        "P-101"
+      ],
+      "band": "Moderate"
+    },
+    {
+      "consequence": 3,
+      "likelihood": 3,
+      "count": 3,
+      "tags": [
+        "P-303",
+        "E-504",
+        "T-906"
+      ],
+      "band": "High"
+    },
+    {
+      "consequence": 3,
+      "likelihood": 4,
+      "count": 6,
+      "tags": [
+        "P-106",
+        "E-107",
+        "E-109",
+        "P-404",
+        "V-409",
+        "P-801"
+      ],
+      "band": "High"
+    },
+    {
+      "consequence": 3,
+      "likelihood": 5,
+      "count": 9,
+      "tags": [
+        "P-203",
+        "H-208",
+        "E-307",
+        "E-405",
+        "K-501",
+        "P-503",
+        "H-506",
+        "K-701"
+      ],
+      "band": "Very High"
+    },
+    {
+      "consequence": 4,
+      "likelihood": 1,
+      "count": 0,
+      "tags": [],
+      "band": "Moderate"
+    },
+    {
+      "consequence": 4,
+      "likelihood": 2,
+      "count": 3,
+      "tags": [
+        "E-108",
+        "C-112",
+        "P-502"
+      ],
+      "band": "Moderate"
+    },
+    {
+      "consequence": 4,
+      "likelihood": 3,
+      "count": 7,
+      "tags": [
+        "C-111",
+        "H-113",
+        "P-202",
+        "K-302",
+        "P-402",
+        "C-408",
+        "P-601"
+      ],
+      "band": "High"
+    },
+    {
+      "consequence": 4,
+      "likelihood": 4,
+      "count": 2,
+      "tags": [
+        "C-207",
+        "P-304"
+      ],
+      "band": "Very High"
+    },
+    {
+      "consequence": 4,
+      "likelihood": 5,
+      "count": 3,
+      "tags": [
+        "P-201",
+        "P-305",
+        "E-308"
+      ],
+      "band": "Extreme"
+    },
+    {
+      "consequence": 5,
+      "likelihood": 1,
+      "count": 0,
+      "tags": [],
+      "band": "Moderate"
+    },
+    {
+      "consequence": 5,
+      "likelihood": 2,
+      "count": 1,
+      "tags": [
+        "H-309"
+      ],
+      "band": "High"
+    },
+    {
+      "consequence": 5,
+      "likelihood": 3,
+      "count": 1,
+      "tags": [
+        "P-104"
+      ],
+      "band": "Very High"
+    },
+    {
+      "consequence": 5,
+      "likelihood": 4,
+      "count": 0,
+      "tags": [],
+      "band": "Extreme"
+    },
+    {
+      "consequence": 5,
+      "likelihood": 5,
+      "count": 0,
+      "tags": [],
+      "band": "Extreme"
+    }
+  ],
+  "twin": {
+    "asset": "P-101",
+    "service": "Crude charge",
+    "unit": "CDU",
+    "rated_power_kw": 530.0,
+    "rated_efficiency_pct": 86.0,
+    "iso10816_alarm": 0.3,
+    "iso10816_trip": 0.45,
+    "current_vibration": 0.43,
+    "current_temp": 195.0,
+    "current_power_kw": 581.3,
+    "current_efficiency_pct": 75.4,
+    "baseline_power_kw": 455.8,
+    "excess_power_kw": 50.64,
+    "carbon_lb_per_hr": 43.04,
+    "excess_cost_usd_per_yr": 37707.0,
+    "rul_days": 42,
+    "health": 62,
+    "streams": [
+      {
+        "t": "00:00",
+        "vibration": 0.088,
+        "bearing_temp": 176.1,
+        "discharge_p": 422.7,
+        "power_kw": 537.5
+      },
+      {
+        "t": "01:00",
+        "vibration": 0.094,
+        "bearing_temp": 176.5,
+        "discharge_p": 423.5,
+        "power_kw": 533.1
+      },
+      {
+        "t": "02:00",
+        "vibration": 0.089,
+        "bearing_temp": 173.8,
+        "discharge_p": 417.0,
+        "power_kw": 538.6
+      },
+      {
+        "t": "03:00",
+        "vibration": 0.087,
+        "bearing_temp": 174.5,
+        "discharge_p": 424.5,
+        "power_kw": 540.3
+      },
+      {
+        "t": "04:00",
+        "vibration": 0.081,
+        "bearing_temp": 173.3,
+        "discharge_p": 423.6,
+        "power_kw": 537.4
+      },
+      {
+        "t": "05:00",
+        "vibration": 0.091,
+        "bearing_temp": 175.1,
+        "discharge_p": 419.2,
+        "power_kw": 544.7
+      },
+      {
+        "t": "06:00",
+        "vibration": 0.086,
+        "bearing_temp": 174.1,
+        "discharge_p": 417.8,
+        "power_kw": 534.1
+      },
+      {
+        "t": "07:00",
+        "vibration": 0.075,
+        "bearing_temp": 173.4,
+        "discharge_p": 418.0,
+        "power_kw": 543.4
+      },
+      {
+        "t": "08:00",
+        "vibration": 0.087,
+        "bearing_temp": 174.8,
+        "discharge_p": 421.1,
+        "power_kw": 538.0
+      },
+      {
+        "t": "09:00",
+        "vibration": 0.074,
+        "bearing_temp": 173.9,
+        "discharge_p": 416.1,
+        "power_kw": 529.8
+      },
+      {
+        "t": "10:00",
+        "vibration": 0.087,
+        "bearing_temp": 172.6,
+        "discharge_p": 420.3,
+        "power_kw": 547.7
+      },
+      {
+        "t": "11:00",
+        "vibration": 0.096,
+        "bearing_temp": 176.0,
+        "discharge_p": 420.6,
+        "power_kw": 539.0
+      },
+      {
+        "t": "12:00",
+        "vibration": 0.092,
+        "bearing_temp": 174.1,
+        "discharge_p": 419.8,
+        "power_kw": 538.9
+      },
+      {
+        "t": "13:00",
+        "vibration": 0.072,
+        "bearing_temp": 174.7,
+        "discharge_p": 413.3,
+        "power_kw": 542.1
+      },
+      {
+        "t": "14:00",
+        "vibration": 0.056,
+        "bearing_temp": 171.4,
+        "discharge_p": 415.2,
+        "power_kw": 533.4
+      },
+      {
+        "t": "15:00",
+        "vibration": 0.075,
+        "bearing_temp": 173.1,
+        "discharge_p": 425.3,
+        "power_kw": 535.1
+      },
+      {
+        "t": "16:00",
+        "vibration": 0.154,
+        "bearing_temp": 180.6,
+        "discharge_p": 417.6,
+        "power_kw": 552.1
+      },
+      {
+        "t": "17:00",
+        "vibration": 0.198,
+        "bearing_temp": 181.5,
+        "discharge_p": 429.1,
+        "power_kw": 554.3
+      },
+      {
+        "t": "18:00",
+        "vibration": 0.2,
+        "bearing_temp": 181.7,
+        "discharge_p": 427.0,
+        "power_kw": 551.9
+      },
+      {
+        "t": "19:00",
+        "vibration": 0.262,
+        "bearing_temp": 185.0,
+        "discharge_p": 418.8,
+        "power_kw": 552.3
+      },
+      {
+        "t": "20:00",
+        "vibration": 0.278,
+        "bearing_temp": 186.0,
+        "discharge_p": 423.9,
+        "power_kw": 560.5
+      },
+      {
+        "t": "21:00",
+        "vibration": 0.338,
+        "bearing_temp": 190.7,
+        "discharge_p": 421.9,
+        "power_kw": 562.7
+      },
+      {
+        "t": "22:00",
+        "vibration": 0.412,
+        "bearing_temp": 197.2,
+        "discharge_p": 421.1,
+        "power_kw": 577.4
+      },
+      {
+        "t": "23:00",
+        "vibration": 0.43,
+        "bearing_temp": 195.0,
+        "discharge_p": 422.0,
+        "power_kw": 581.3
+      }
+    ],
+    "fft": [
+      {
+        "label": "0.5x",
+        "amplitude": 0.05
+      },
+      {
+        "label": "1x",
+        "amplitude": 0.22
+      },
+      {
+        "label": "2x",
+        "amplitude": 0.66
+      },
+      {
+        "label": "3x",
+        "amplitude": 0.14
+      },
+      {
+        "label": "4x",
+        "amplitude": 0.08
+      },
+      {
+        "label": "BPFO",
+        "amplitude": 0.12
+      },
+      {
+        "label": "BSF",
+        "amplitude": 0.06
+      }
+    ],
+    "dominantFreq": "2x",
+    "modeDiagnosis": "Coupling misalignment — strong 2x peak with axial component.",
+    "degradationCurve": [
+      {
+        "day": 0,
+        "eff": 75.6
+      },
+      {
+        "day": 1,
+        "eff": 75.4
+      },
+      {
+        "day": 2,
+        "eff": 75.1
+      },
+      {
+        "day": 3,
+        "eff": 75.0
+      },
+      {
+        "day": 4,
+        "eff": 74.5
+      },
+      {
+        "day": 5,
+        "eff": 74.6
+      },
+      {
+        "day": 6,
+        "eff": 74.6
+      },
+      {
+        "day": 7,
+        "eff": 74.2
+      },
+      {
+        "day": 8,
+        "eff": 74.0
+      },
+      {
+        "day": 9,
+        "eff": 74.1
+      },
+      {
+        "day": 10,
+        "eff": 73.8
+      },
+      {
+        "day": 11,
+        "eff": 74.0
+      },
+      {
+        "day": 12,
+        "eff": 73.6
+      },
+      {
+        "day": 13,
+        "eff": 73.9
+      },
+      {
+        "day": 14,
+        "eff": 73.5
+      },
+      {
+        "day": 15,
+        "eff": 73.4
+      },
+      {
+        "day": 16,
+        "eff": 73.4
+      },
+      {
+        "day": 17,
+        "eff": 73.2
+      },
+      {
+        "day": 18,
+        "eff": 73.2
+      },
+      {
+        "day": 19,
+        "eff": 73.0
+      },
+      {
+        "day": 20,
+        "eff": 72.9
+      },
+      {
+        "day": 21,
+        "eff": 72.7
+      },
+      {
+        "day": 22,
+        "eff": 72.6
+      },
+      {
+        "day": 23,
+        "eff": 72.7
+      },
+      {
+        "day": 24,
+        "eff": 72.4
+      },
+      {
+        "day": 25,
+        "eff": 72.0
+      },
+      {
+        "day": 26,
+        "eff": 72.2
+      },
+      {
+        "day": 27,
+        "eff": 72.0
+      },
+      {
+        "day": 28,
+        "eff": 72.2
+      },
+      {
+        "day": 29,
+        "eff": 72.2
+      },
+      {
+        "day": 30,
+        "eff": 72.3
+      },
+      {
+        "day": 31,
+        "eff": 72.0
+      },
+      {
+        "day": 32,
+        "eff": 72.0
+      },
+      {
+        "day": 33,
+        "eff": 72.0
+      },
+      {
+        "day": 34,
+        "eff": 72.0
+      },
+      {
+        "day": 35,
+        "eff": 72.0
+      },
+      {
+        "day": 36,
+        "eff": 72.0
+      },
+      {
+        "day": 37,
+        "eff": 72.0
+      },
+      {
+        "day": 38,
+        "eff": 72.0
+      },
+      {
+        "day": 39,
+        "eff": 72.0
+      },
+      {
+        "day": 40,
+        "eff": 72.0
+      },
+      {
+        "day": 41,
+        "eff": 72.0
+      },
+      {
+        "day": 42,
+        "eff": 72.0
+      },
+      {
+        "day": 43,
+        "eff": 72.0
+      },
+      {
+        "day": 44,
+        "eff": 72.0
+      },
+      {
+        "day": 45,
+        "eff": 72.0
+      },
+      {
+        "day": 46,
+        "eff": 72.0
+      },
+      {
+        "day": 47,
+        "eff": 72.0
+      },
+      {
+        "day": 48,
+        "eff": 72.0
+      },
+      {
+        "day": 49,
+        "eff": 72.0
+      },
+      {
+        "day": 50,
+        "eff": 72.0
+      },
+      {
+        "day": 51,
+        "eff": 72.0
+      },
+      {
+        "day": 52,
+        "eff": 72.0
+      },
+      {
+        "day": 53,
+        "eff": 72.0
+      },
+      {
+        "day": 54,
+        "eff": 72.0
+      },
+      {
+        "day": 55,
+        "eff": 72.0
+      },
+      {
+        "day": 56,
+        "eff": 72.0
+      },
+      {
+        "day": 57,
+        "eff": 72.0
+      },
+      {
+        "day": 58,
+        "eff": 72.0
+      },
+      {
+        "day": 59,
+        "eff": 72.0
+      },
+      {
+        "day": 60,
+        "eff": 72.0
+      },
+      {
+        "day": 61,
+        "eff": 72.0
+      },
+      {
+        "day": 62,
+        "eff": 72.0
+      },
+      {
+        "day": 63,
+        "eff": 72.0
+      },
+      {
+        "day": 64,
+        "eff": 72.0
+      },
+      {
+        "day": 65,
+        "eff": 72.0
+      },
+      {
+        "day": 66,
+        "eff": 72.0
+      },
+      {
+        "day": 67,
+        "eff": 72.0
+      },
+      {
+        "day": 68,
+        "eff": 72.0
+      },
+      {
+        "day": 69,
+        "eff": 72.0
+      },
+      {
+        "day": 70,
+        "eff": 72.0
+      },
+      {
+        "day": 71,
+        "eff": 72.0
+      },
+      {
+        "day": 72,
+        "eff": 72.0
+      },
+      {
+        "day": 73,
+        "eff": 72.0
+      },
+      {
+        "day": 74,
+        "eff": 72.0
+      },
+      {
+        "day": 75,
+        "eff": 72.0
+      },
+      {
+        "day": 76,
+        "eff": 72.0
+      },
+      {
+        "day": 77,
+        "eff": 72.0
+      },
+      {
+        "day": 78,
+        "eff": 72.0
+      },
+      {
+        "day": 79,
+        "eff": 72.0
+      },
+      {
+        "day": 80,
+        "eff": 72.0
+      },
+      {
+        "day": 81,
+        "eff": 72.0
+      },
+      {
+        "day": 82,
+        "eff": 72.0
+      },
+      {
+        "day": 83,
+        "eff": 72.0
+      },
+      {
+        "day": 84,
+        "eff": 72.0
+      },
+      {
+        "day": 85,
+        "eff": 72.0
+      },
+      {
+        "day": 86,
+        "eff": 72.0
+      },
+      {
+        "day": 87,
+        "eff": 72.0
+      },
+      {
+        "day": 88,
+        "eff": 72.0
+      },
+      {
+        "day": 89,
+        "eff": 72.0
+      },
+      {
+        "day": 90,
+        "eff": 72.0
+      }
+    ],
+    "alarms": [
+      {
+        "ts": "02:14",
+        "severity": "Low",
+        "msg": "Bearing temp trend slope +0.3 °F/h"
+      },
+      {
+        "ts": "06:48",
+        "severity": "Medium",
+        "msg": "Vibration 2x harmonic crossed warning band"
+      },
+      {
+        "ts": "13:22",
+        "severity": "High",
+        "msg": "ISO 10816 alarm: vibration RMS > 0.30 in/s"
+      },
+      {
+        "ts": "19:05",
+        "severity": "Critical",
+        "msg": "Predictive engine projects 42-day RUL"
+      }
+    ]
+  },
+  "predictive": {
+    "weibull": [
+      {
+        "tag": "P-104",
+        "asset": "Pump · Reflux",
+        "unit": "CDU",
+        "beta": 1.98,
+        "eta_hrs": 6793,
+        "mttf_hrs": 6022,
+        "reliabilityAt8760": 19.1
+      },
+      {
+        "tag": "P-106",
+        "asset": "Pump · Reflux",
+        "unit": "CDU",
+        "beta": 1.97,
+        "eta_hrs": 3862,
+        "mttf_hrs": 3424,
+        "reliabilityAt8760": 0.7
+      },
+      {
+        "tag": "E-107",
+        "asset": "Exchanger · Feed/effluent",
+        "unit": "CDU",
+        "beta": 3.15,
+        "eta_hrs": 5595,
+        "mttf_hrs": 5008,
+        "reliabilityAt8760": 1.7
+      },
+      {
+        "tag": "E-109",
+        "asset": "Exchanger · Reboiler",
+        "unit": "CDU",
+        "beta": 2.76,
+        "eta_hrs": 4912,
+        "mttf_hrs": 4372,
+        "reliabilityAt8760": 0.7
+      },
+      {
+        "tag": "C-111",
+        "asset": "Column · Splitter",
+        "unit": "CDU",
+        "beta": 3.05,
+        "eta_hrs": 8018,
+        "mttf_hrs": 7165,
+        "reliabilityAt8760": 27.0
+      },
+      {
+        "tag": "H-113",
+        "asset": "FiredHeater · Vacuum heater",
+        "unit": "CDU",
+        "beta": 2.62,
+        "eta_hrs": 6722,
+        "mttf_hrs": 5972,
+        "reliabilityAt8760": 13.5
+      },
+      {
+        "tag": "P-201",
+        "asset": "Pump · Boiler feedwater",
+        "unit": "VDU",
+        "beta": 3.27,
+        "eta_hrs": 4294,
+        "mttf_hrs": 3851,
+        "reliabilityAt8760": 0.0
+      },
+      {
+        "tag": "P-202",
+        "asset": "Pump · Cooling water",
+        "unit": "VDU",
+        "beta": 1.59,
+        "eta_hrs": 4603,
+        "mttf_hrs": 4129,
+        "reliabilityAt8760": 6.2
+      },
+      {
+        "tag": "P-203",
+        "asset": "Pump · Slurry transfer",
+        "unit": "VDU",
+        "beta": 2.37,
+        "eta_hrs": 5142,
+        "mttf_hrs": 4558,
+        "reliabilityAt8760": 2.9
+      },
+      {
+        "tag": "C-207",
+        "asset": "Column · Side stripper",
+        "unit": "VDU",
+        "beta": 1.1,
+        "eta_hrs": 5810,
+        "mttf_hrs": 5606,
+        "reliabilityAt8760": 20.8
+      },
+      {
+        "tag": "H-208",
+        "asset": "FiredHeater · Charge heater",
+        "unit": "VDU",
+        "beta": 2.61,
+        "eta_hrs": 5097,
+        "mttf_hrs": 4528,
+        "reliabilityAt8760": 1.6
+      },
+      {
+        "tag": "K-302",
+        "asset": "Compressor · Reactor effluent",
+        "unit": "HCU",
+        "beta": 2.83,
+        "eta_hrs": 7442,
+        "mttf_hrs": 6630,
+        "reliabilityAt8760": 20.5
+      },
+      {
+        "tag": "P-304",
+        "asset": "Pump · Crude charge",
+        "unit": "HCU",
+        "beta": 2.73,
+        "eta_hrs": 5269,
+        "mttf_hrs": 4688,
+        "reliabilityAt8760": 1.8
+      },
+      {
+        "tag": "P-305",
+        "asset": "Pump · Bottoms",
+        "unit": "HCU",
+        "beta": 1.69,
+        "eta_hrs": 1810,
+        "mttf_hrs": 1616,
+        "reliabilityAt8760": 0.0
+      },
+      {
+        "tag": "E-307",
+        "asset": "Exchanger · Overhead condenser",
+        "unit": "HCU",
+        "beta": 1.18,
+        "eta_hrs": 5165,
+        "mttf_hrs": 4880,
+        "reliabilityAt8760": 15.5
+      },
+      {
+        "tag": "E-308",
+        "asset": "Exchanger · Overhead condenser",
+        "unit": "HCU",
+        "beta": 2.02,
+        "eta_hrs": 4351,
+        "mttf_hrs": 3856,
+        "reliabilityAt8760": 1.6
+      },
+      {
+        "tag": "P-402",
+        "asset": "Pump · Crude charge",
+        "unit": "FCC",
+        "beta": 2.26,
+        "eta_hrs": 4269,
+        "mttf_hrs": 3782,
+        "reliabilityAt8760": 0.6
+      },
+      {
+        "tag": "P-404",
+        "asset": "Pump · Cooling water",
+        "unit": "FCC",
+        "beta": 1.52,
+        "eta_hrs": 6270,
+        "mttf_hrs": 5652,
+        "reliabilityAt8760": 19.0
+      }
+    ],
+    "rul": [
+      {
+        "tag": "P-104",
+        "asset": "Pump · Reflux",
+        "unit": "CDU",
+        "p10_days": 33,
+        "p50_days": 45,
+        "p90_days": 57,
+        "current_days": 45,
+        "trend": "improving"
+      },
+      {
+        "tag": "P-106",
+        "asset": "Pump · Reflux",
+        "unit": "CDU",
+        "p10_days": 79,
+        "p50_days": 109,
+        "p90_days": 139,
+        "current_days": 109,
+        "trend": "improving"
+      },
+      {
+        "tag": "E-107",
+        "asset": "Exchanger · Feed/effluent",
+        "unit": "CDU",
+        "p10_days": 65,
+        "p50_days": 89,
+        "p90_days": 113,
+        "current_days": 89,
+        "trend": "improving"
+      },
+      {
+        "tag": "E-109",
+        "asset": "Exchanger · Reboiler",
+        "unit": "CDU",
+        "p10_days": 39,
+        "p50_days": 54,
+        "p90_days": 69,
+        "current_days": 54,
+        "trend": "stable"
+      },
+      {
+        "tag": "C-111",
+        "asset": "Column · Splitter",
+        "unit": "CDU",
+        "p10_days": 55,
+        "p50_days": 76,
+        "p90_days": 97,
+        "current_days": 76,
+        "trend": "improving"
+      },
+      {
+        "tag": "H-113",
+        "asset": "FiredHeater · Vacuum heater",
+        "unit": "CDU",
+        "p10_days": 63,
+        "p50_days": 87,
+        "p90_days": 111,
+        "current_days": 87,
+        "trend": "declining"
+      },
+      {
+        "tag": "P-201",
+        "asset": "Pump · Boiler feedwater",
+        "unit": "VDU",
+        "p10_days": 26,
+        "p50_days": 36,
+        "p90_days": 46,
+        "current_days": 36,
+        "trend": "declining"
+      },
+      {
+        "tag": "P-202",
+        "asset": "Pump · Cooling water",
+        "unit": "VDU",
+        "p10_days": 67,
+        "p50_days": 92,
+        "p90_days": 117,
+        "current_days": 92,
+        "trend": "stable"
+      },
+      {
+        "tag": "P-203",
+        "asset": "Pump · Slurry transfer",
+        "unit": "VDU",
+        "p10_days": 69,
+        "p50_days": 95,
+        "p90_days": 121,
+        "current_days": 95,
+        "trend": "stable"
+      },
+      {
+        "tag": "C-207",
+        "asset": "Column · Side stripper",
+        "unit": "VDU",
+        "p10_days": 76,
+        "p50_days": 105,
+        "p90_days": 134,
+        "current_days": 105,
+        "trend": "stable"
+      },
+      {
+        "tag": "H-208",
+        "asset": "FiredHeater · Charge heater",
+        "unit": "VDU",
+        "p10_days": 70,
+        "p50_days": 97,
+        "p90_days": 124,
+        "current_days": 97,
+        "trend": "declining"
+      },
+      {
+        "tag": "K-302",
+        "asset": "Compressor · Reactor effluent",
+        "unit": "HCU",
+        "p10_days": 58,
+        "p50_days": 80,
+        "p90_days": 102,
+        "current_days": 80,
+        "trend": "stable"
+      },
+      {
+        "tag": "P-304",
+        "asset": "Pump · Crude charge",
+        "unit": "HCU",
+        "p10_days": 69,
+        "p50_days": 95,
+        "p90_days": 121,
+        "current_days": 95,
+        "trend": "declining"
+      },
+      {
+        "tag": "P-305",
+        "asset": "Pump · Bottoms",
+        "unit": "HCU",
+        "p10_days": 25,
+        "p50_days": 34,
+        "p90_days": 43,
+        "current_days": 34,
+        "trend": "declining"
+      },
+      {
+        "tag": "E-307",
+        "asset": "Exchanger · Overhead condenser",
+        "unit": "HCU",
+        "p10_days": 80,
+        "p50_days": 111,
+        "p90_days": 142,
+        "current_days": 111,
+        "trend": "declining"
+      },
+      {
+        "tag": "E-308",
+        "asset": "Exchanger · Overhead condenser",
+        "unit": "HCU",
+        "p10_days": 27,
+        "p50_days": 37,
+        "p90_days": 47,
+        "current_days": 37,
+        "trend": "declining"
+      },
+      {
+        "tag": "P-402",
+        "asset": "Pump · Crude charge",
+        "unit": "FCC",
+        "p10_days": 78,
+        "p50_days": 107,
+        "p90_days": 136,
+        "current_days": 107,
+        "trend": "declining"
+      },
+      {
+        "tag": "P-404",
+        "asset": "Pump · Cooling water",
+        "unit": "FCC",
+        "p10_days": 52,
+        "p50_days": 72,
+        "p90_days": 92,
+        "current_days": 72,
+        "trend": "declining"
+      }
+    ],
+    "intervalOptimizer": [
+      {
+        "tag": "P-104",
+        "asset": "Pump · Reflux",
+        "current_days": 240,
+        "optimal_days": 180,
+        "delta_days": -60,
+        "savings_kusd_per_yr": 218.7,
+        "riskBefore_pct": 9.8,
+        "riskAfter_pct": 7.8
+      },
+      {
+        "tag": "P-106",
+        "asset": "Pump · Reflux",
+        "current_days": 240,
+        "optimal_days": 150,
+        "delta_days": -90,
+        "savings_kusd_per_yr": 205.7,
+        "riskBefore_pct": 10.5,
+        "riskAfter_pct": 5.7
+      },
+      {
+        "tag": "E-107",
+        "asset": "Exchanger · Feed/effluent",
+        "current_days": 90,
+        "optimal_days": 60,
+        "delta_days": -30,
+        "savings_kusd_per_yr": 91.1,
+        "riskBefore_pct": 13.2,
+        "riskAfter_pct": 8.3
+      },
+      {
+        "tag": "E-109",
+        "asset": "Exchanger · Reboiler",
+        "current_days": 180,
+        "optimal_days": 120,
+        "delta_days": -60,
+        "savings_kusd_per_yr": 194.7,
+        "riskBefore_pct": 14.0,
+        "riskAfter_pct": 11.0
+      },
+      {
+        "tag": "C-111",
+        "asset": "Column · Splitter",
+        "current_days": 90,
+        "optimal_days": 75,
+        "delta_days": -15,
+        "savings_kusd_per_yr": 62.1,
+        "riskBefore_pct": 11.8,
+        "riskAfter_pct": 6.9
+      },
+      {
+        "tag": "H-113",
+        "asset": "FiredHeater · Vacuum heater",
+        "current_days": 120,
+        "optimal_days": 105,
+        "delta_days": -15,
+        "savings_kusd_per_yr": 59.3,
+        "riskBefore_pct": 11.2,
+        "riskAfter_pct": 6.3
+      },
+      {
+        "tag": "P-201",
+        "asset": "Pump · Boiler feedwater",
+        "current_days": 120,
+        "optimal_days": 150,
+        "delta_days": 30,
+        "savings_kusd_per_yr": 112.7,
+        "riskBefore_pct": 10.7,
+        "riskAfter_pct": 8.1
+      },
+      {
+        "tag": "P-202",
+        "asset": "Pump · Cooling water",
+        "current_days": 180,
+        "optimal_days": 90,
+        "delta_days": -90,
+        "savings_kusd_per_yr": 293.1,
+        "riskBefore_pct": 12.4,
+        "riskAfter_pct": 9.0
+      },
+      {
+        "tag": "P-203",
+        "asset": "Pump · Slurry transfer",
+        "current_days": 180,
+        "optimal_days": 135,
+        "delta_days": -45,
+        "savings_kusd_per_yr": 90.5,
+        "riskBefore_pct": 11.3,
+        "riskAfter_pct": 7.8
+      },
+      {
+        "tag": "C-207",
+        "asset": "Column · Side stripper",
+        "current_days": 90,
+        "optimal_days": 60,
+        "delta_days": -30,
+        "savings_kusd_per_yr": 111.5,
+        "riskBefore_pct": 14.7,
+        "riskAfter_pct": 10.6
+      },
+      {
+        "tag": "H-208",
+        "asset": "FiredHeater · Charge heater",
+        "current_days": 90,
+        "optimal_days": 75,
+        "delta_days": -15,
+        "savings_kusd_per_yr": 30.7,
+        "riskBefore_pct": 10.4,
+        "riskAfter_pct": 6.8
+      },
+      {
+        "tag": "K-302",
+        "asset": "Compressor · Reactor effluent",
+        "current_days": 180,
+        "optimal_days": 135,
+        "delta_days": -45,
+        "savings_kusd_per_yr": 155.6,
+        "riskBefore_pct": 8.8,
+        "riskAfter_pct": 4.1
+      }
+    ],
+    "alerts": [
+      {
+        "ts": "2026-05-19",
+        "tag": "P-104",
+        "asset": "Pump · Reflux",
+        "severity": "Critical",
+        "detector": "Process anomaly",
+        "description": "Discharge head deviation from curve > 4 %",
+        "recommended": "Re-tune control loop and verify trim wear",
+        "rul_change_days": -31
+      },
+      {
+        "ts": "2026-05-13",
+        "tag": "P-106",
+        "asset": "Pump · Reflux",
+        "severity": "High",
+        "detector": "Power signature",
+        "description": "Inrush envelope distortion 9 %",
+        "recommended": "Run vibration check; inspect motor bearings",
+        "rul_change_days": -13
+      },
+      {
+        "ts": "2026-05-22",
+        "tag": "E-107",
+        "asset": "Exchanger · Feed/effluent",
+        "severity": "Medium",
+        "detector": "Process anomaly",
+        "description": "Discharge head deviation from curve > 4 %",
+        "recommended": "Re-tune control loop and verify trim wear",
+        "rul_change_days": -16
+      },
+      {
+        "ts": "2026-05-14",
+        "tag": "E-109",
+        "asset": "Exchanger · Reboiler",
+        "severity": "Low",
+        "detector": "Thermography",
+        "description": "Bearing housing ΔT > 18 °F vs sister asset",
+        "recommended": "Investigate cooling water flow / bearing wear",
+        "rul_change_days": -20
+      },
+      {
+        "ts": "2026-05-20",
+        "tag": "C-111",
+        "asset": "Column · Splitter",
+        "severity": "Critical",
+        "detector": "Power signature",
+        "description": "Inrush envelope distortion 9 %",
+        "recommended": "Run vibration check; inspect motor bearings",
+        "rul_change_days": -20
+      },
+      {
+        "ts": "2026-05-21",
+        "tag": "H-113",
+        "asset": "FiredHeater · Vacuum heater",
+        "severity": "High",
+        "detector": "Vibration spectral",
+        "description": "Spectral peak at 2x RPM crossed warning band",
+        "recommended": "Schedule laser shaft alignment in next 14 days",
+        "rul_change_days": -8
+      },
+      {
+        "ts": "2026-05-16",
+        "tag": "P-201",
+        "asset": "Pump · Boiler feedwater",
+        "severity": "Medium",
+        "detector": "Power signature",
+        "description": "Inrush envelope distortion 9 %",
+        "recommended": "Run vibration check; inspect motor bearings",
+        "rul_change_days": -14
+      },
+      {
+        "ts": "2026-05-18",
+        "tag": "P-202",
+        "asset": "Pump · Cooling water",
+        "severity": "Low",
+        "detector": "Process anomaly",
+        "description": "Discharge head deviation from curve > 4 %",
+        "recommended": "Re-tune control loop and verify trim wear",
+        "rul_change_days": -13
+      },
+      {
+        "ts": "2026-05-13",
+        "tag": "P-203",
+        "asset": "Pump · Slurry transfer",
+        "severity": "Critical",
+        "detector": "Vibration spectral",
+        "description": "Spectral peak at 2x RPM crossed warning band",
+        "recommended": "Schedule laser shaft alignment in next 14 days",
+        "rul_change_days": -25
+      },
+      {
+        "ts": "2026-05-20",
+        "tag": "C-207",
+        "asset": "Column · Side stripper",
+        "severity": "High",
+        "detector": "Lube oil ferrography",
+        "description": "Iron PPM trend exceeded baseline 3σ",
+        "recommended": "Replace lube; inspect bearings during next M/C window",
+        "rul_change_days": -32
+      }
+    ],
+    "modelCoverage": [
+      {
+        "unit": "CDU",
+        "covered": 13,
+        "total": 14
+      },
+      {
+        "unit": "VDU",
+        "covered": 6,
+        "total": 8
+      },
+      {
+        "unit": "HCU",
+        "covered": 8,
+        "total": 9
+      },
+      {
+        "unit": "FCC",
+        "covered": 8,
+        "total": 9
+      },
+      {
+        "unit": "Reformer",
+        "covered": 5,
+        "total": 6
+      },
+      {
+        "unit": "Alkylation",
+        "covered": 4,
+        "total": 5
+      },
+      {
+        "unit": "HDS",
+        "covered": 4,
+        "total": 5
+      },
+      {
+        "unit": "Sulfur",
+        "covered": 1,
+        "total": 2
+      },
+      {
+        "unit": "Utilities",
+        "covered": 4,
+        "total": 6
+      }
+    ]
+  },
+  "fmea": {
+    "asset": "P-101",
+    "rows": [
+      {
+        "tag": "P-104",
+        "component": "Mechanical seal",
+        "failureMode": "Seal face damage",
+        "effect": "Process leak / fire risk",
+        "cause": "Dry-run / pumping with low NPSH",
+        "severity": 8,
+        "occurrence": 4,
+        "detection": 5,
+        "rpn": 160,
+        "current_controls": "Continuous seal flush monitoring",
+        "recommended": "Install seal-failure detector and condition-based PM",
+        "responsible": "Maintenance Mgr",
+        "status": "Mitigated"
+      },
+      {
+        "tag": "P-106",
+        "component": "Coupling",
+        "failureMode": "Misalignment",
+        "effect": "Bearing wear, vibration",
+        "cause": "Foundation settlement / thermal growth",
+        "severity": 7,
+        "occurrence": 6,
+        "detection": 4,
+        "rpn": 168,
+        "current_controls": "6-mo laser alignment check",
+        "recommended": "Move to thermography monitoring + tighter alignment tolerance",
+        "responsible": "Maintenance Mgr",
+        "status": "Mitigated"
+      },
+      {
+        "tag": "E-107",
+        "component": "Anti-friction bearing",
+        "failureMode": "Outer-race spalling",
+        "effect": "Catastrophic seizure",
+        "cause": "Lubricant contamination / overload",
+        "severity": 10,
+        "occurrence": 3,
+        "detection": 5,
+        "rpn": 150,
+        "current_controls": "Periodic ferrography",
+        "recommended": "Implement online vibration + automatic grease-purger",
+        "responsible": "Operations Mgr",
+        "status": "Mitigated"
+      },
+      {
+        "tag": "E-109",
+        "component": "Impeller",
+        "failureMode": "Cavitation erosion",
+        "effect": "Capacity loss; vibration",
+        "cause": "Insufficient NPSH at runout",
+        "severity": 6,
+        "occurrence": 4,
+        "detection": 4,
+        "rpn": 96,
+        "current_controls": "Process trend on discharge pressure",
+        "recommended": "Install NPSH-margin alarm + variable speed control",
+        "responsible": "Maintenance Mgr",
+        "status": "Closed"
+      },
+      {
+        "tag": "C-111",
+        "component": "Tube bundle",
+        "failureMode": "Foulant deposition",
+        "effect": "Heat-transfer loss; pressure drop",
+        "cause": "Crude characteristics / low velocity",
+        "severity": 6,
+        "occurrence": 9,
+        "detection": 7,
+        "rpn": 378,
+        "current_controls": "DT/DP monitoring per shift",
+        "recommended": "Add online chemical injection; PdM thermography",
+        "responsible": "Maintenance Mgr",
+        "status": "Open"
+      },
+      {
+        "tag": "H-113",
+        "component": "Compressor stage",
+        "failureMode": "Surge event",
+        "effect": "Reverse flow; rotor damage",
+        "cause": "Anti-surge controller hunting",
+        "severity": 10,
+        "occurrence": 3,
+        "detection": 3,
+        "rpn": 90,
+        "current_controls": "Surge controller calibration",
+        "recommended": "Upgrade anti-surge to model-predictive control",
+        "responsible": "RE Lead",
+        "status": "Closed"
+      },
+      {
+        "tag": "P-201",
+        "component": "Tube bundle (heater)",
+        "failureMode": "Tube creep / leak",
+        "effect": "Fire / loss of containment",
+        "cause": "Coke deposition; thermal cycling",
+        "severity": 10,
+        "occurrence": 4,
+        "detection": 5,
+        "rpn": 200,
+        "current_controls": "Annual IR thermography",
+        "recommended": "Add online metal-temp monitoring + RBI re-rate",
+        "responsible": "Maintenance Mgr",
+        "status": "Mitigated"
+      },
+      {
+        "tag": "P-202",
+        "component": "Slide valve",
+        "failureMode": "Stick / lag",
+        "effect": "FCC reactor pressure swing",
+        "cause": "Particulate erosion of seat",
+        "severity": 9,
+        "occurrence": 6,
+        "detection": 4,
+        "rpn": 216,
+        "current_controls": "Stroke verification weekly",
+        "recommended": "Continuous position feedback + ML anomaly model",
+        "responsible": "RE Lead",
+        "status": "Open"
+      },
+      {
+        "tag": "P-203",
+        "component": "Mechanical seal",
+        "failureMode": "Seal face damage",
+        "effect": "Process leak / fire risk",
+        "cause": "Dry-run / pumping with low NPSH",
+        "severity": 10,
+        "occurrence": 5,
+        "detection": 4,
+        "rpn": 200,
+        "current_controls": "Continuous seal flush monitoring",
+        "recommended": "Install seal-failure detector and condition-based PM",
+        "responsible": "Operations Mgr",
+        "status": "Mitigated"
+      },
+      {
+        "tag": "C-207",
+        "component": "Coupling",
+        "failureMode": "Misalignment",
+        "effect": "Bearing wear, vibration",
+        "cause": "Foundation settlement / thermal growth",
+        "severity": 6,
+        "occurrence": 6,
+        "detection": 4,
+        "rpn": 144,
+        "current_controls": "6-mo laser alignment check",
+        "recommended": "Move to thermography monitoring + tighter alignment tolerance",
+        "responsible": "Operations Mgr",
+        "status": "Mitigated"
+      },
+      {
+        "tag": "H-208",
+        "component": "Anti-friction bearing",
+        "failureMode": "Outer-race spalling",
+        "effect": "Catastrophic seizure",
+        "cause": "Lubricant contamination / overload",
+        "severity": 9,
+        "occurrence": 4,
+        "detection": 6,
+        "rpn": 216,
+        "current_controls": "Periodic ferrography",
+        "recommended": "Implement online vibration + automatic grease-purger",
+        "responsible": "RE Lead",
+        "status": "Open"
+      },
+      {
+        "tag": "K-302",
+        "component": "Impeller",
+        "failureMode": "Cavitation erosion",
+        "effect": "Capacity loss; vibration",
+        "cause": "Insufficient NPSH at runout",
+        "severity": 6,
+        "occurrence": 3,
+        "detection": 5,
+        "rpn": 90,
+        "current_controls": "Process trend on discharge pressure",
+        "recommended": "Install NPSH-margin alarm + variable speed control",
+        "responsible": "Operations Mgr",
+        "status": "Closed"
+      },
+      {
+        "tag": "P-304",
+        "component": "Tube bundle",
+        "failureMode": "Foulant deposition",
+        "effect": "Heat-transfer loss; pressure drop",
+        "cause": "Crude characteristics / low velocity",
+        "severity": 6,
+        "occurrence": 7,
+        "detection": 7,
+        "rpn": 294,
+        "current_controls": "DT/DP monitoring per shift",
+        "recommended": "Add online chemical injection; PdM thermography",
+        "responsible": "Operations Mgr",
+        "status": "Open"
+      },
+      {
+        "tag": "P-305",
+        "component": "Compressor stage",
+        "failureMode": "Surge event",
+        "effect": "Reverse flow; rotor damage",
+        "cause": "Anti-surge controller hunting",
+        "severity": 10,
+        "occurrence": 3,
+        "detection": 5,
+        "rpn": 150,
+        "current_controls": "Surge controller calibration",
+        "recommended": "Upgrade anti-surge to model-predictive control",
+        "responsible": "Maintenance Mgr",
+        "status": "Mitigated"
+      }
+    ],
+    "fishbone": [
+      {
+        "category": "Man",
+        "causes": [
+          "Inadequate competency on laser alignment",
+          "Inconsistent shift handover notes",
+          "Operator override of bypass valve"
+        ]
+      },
+      {
+        "category": "Machine",
+        "causes": [
+          "Aged coupling beyond OEM life",
+          "Mechanical seal — single-stage only",
+          "Bearing housing without temp probe"
+        ]
+      },
+      {
+        "category": "Method",
+        "causes": [
+          "Calendar-based PM regardless of duty",
+          "RCFA closed without verification",
+          "No condition-based trigger in CMMS"
+        ]
+      },
+      {
+        "category": "Material",
+        "causes": [
+          "Off-spec lube oil received",
+          "Substitute mech-seal supplier in 2025"
+        ]
+      },
+      {
+        "category": "Measurement",
+        "causes": [
+          "Vibration probe drift > 12 mV",
+          "Process FT calibration overdue"
+        ]
+      },
+      {
+        "category": "Environment",
+        "causes": [
+          "Ambient > 105 °F in summer",
+          "Salt-laden air corroding instrumentation"
+        ]
+      }
+    ],
+    "fiveWhy": [
+      {
+        "id": "RCFA-2026-014",
+        "event": "P-103 (Bottoms) mechanical seal failure",
+        "asset": "P-103",
+        "date": "2026-04-12",
+        "whys": [
+          "Why did the seal fail? Faces cracked at outer diameter.",
+          "Why were the faces cracked? Flush flow dropped below 0.5 gpm.",
+          "Why did flush flow drop? Strainer plugged with coking residue.",
+          "Why did the strainer plug? Crude blend changed without flush review.",
+          "Why was the change not flushed? MOC checklist missed seal-flush impact."
+        ],
+        "rootCause": "Management-of-Change procedure did not include rotating-equipment seal flush assessment.",
+        "preventiveAction": "Update MOC template; add seal-flush DP transmitter; weekly trend in CMMS."
+      },
+      {
+        "id": "RCFA-2026-021",
+        "event": "K-301 (Recycle gas) compressor trip",
+        "asset": "K-301",
+        "date": "2026-03-30",
+        "whys": [
+          "Why did the compressor trip? Anti-surge valve cycled four times in 30 s.",
+          "Why did it cycle? PID gain too aggressive for low-flow region.",
+          "Why was the tuning aggressive? Tuning copied from 2018 startup.",
+          "Why no re-tuning? Change of feed composition not flagged.",
+          "Why not flagged? No process change notification to controls team."
+        ],
+        "rootCause": "Decoupled controls tuning from feed composition change procedure.",
+        "preventiveAction": "Add anti-surge re-tune to feed-change runbook; install MPC supervisory layer."
+      }
+    ],
+    "cases": [
+      {
+        "id": "RCFA-2026-001",
+        "asset": "P-104",
+        "unit": "CDU",
+        "date": "2025-10-10",
+        "status": "Closed",
+        "mttd_hrs": 5.0,
+        "mttr_hrs": 58.5,
+        "cost_kusd": 1077.8,
+        "recurrencePrevented": true,
+        "method": "FTA"
+      },
+      {
+        "id": "RCFA-2026-002",
+        "asset": "P-106",
+        "unit": "CDU",
+        "date": "2026-04-29",
+        "status": "InAnalysis",
+        "mttd_hrs": 2.2,
+        "mttr_hrs": 16.1,
+        "cost_kusd": 70.1,
+        "recurrencePrevented": true,
+        "method": "FTA"
+      },
+      {
+        "id": "RCFA-2026-003",
+        "asset": "E-107",
+        "unit": "CDU",
+        "date": "2026-05-13",
+        "status": "Closed",
+        "mttd_hrs": 0.8,
+        "mttr_hrs": 24.9,
+        "cost_kusd": 604.1,
+        "recurrencePrevented": true,
+        "method": "5-Why"
+      },
+      {
+        "id": "RCFA-2026-004",
+        "asset": "E-109",
+        "unit": "CDU",
+        "date": "2026-03-21",
+        "status": "Closed",
+        "mttd_hrs": 3.2,
+        "mttr_hrs": 56.9,
+        "cost_kusd": 810.2,
+        "recurrencePrevented": false,
+        "method": "Fishbone"
+      },
+      {
+        "id": "RCFA-2026-005",
+        "asset": "C-111",
+        "unit": "CDU",
+        "date": "2025-12-11",
+        "status": "Open",
+        "mttd_hrs": 2.4,
+        "mttr_hrs": 58.9,
+        "cost_kusd": 168.2,
+        "recurrencePrevented": true,
+        "method": "Fishbone"
+      },
+      {
+        "id": "RCFA-2026-006",
+        "asset": "H-113",
+        "unit": "CDU",
+        "date": "2025-09-23",
+        "status": "Closed",
+        "mttd_hrs": 2.4,
+        "mttr_hrs": 11.9,
+        "cost_kusd": 1074.0,
+        "recurrencePrevented": false,
+        "method": "Fishbone"
+      },
+      {
+        "id": "RCFA-2026-007",
+        "asset": "P-201",
+        "unit": "VDU",
+        "date": "2025-12-30",
+        "status": "InAnalysis",
+        "mttd_hrs": 1.4,
+        "mttr_hrs": 32.2,
+        "cost_kusd": 635.3,
+        "recurrencePrevented": true,
+        "method": "RCFA"
+      },
+      {
+        "id": "RCFA-2026-008",
+        "asset": "P-202",
+        "unit": "VDU",
+        "date": "2025-10-20",
+        "status": "Closed",
+        "mttd_hrs": 1.5,
+        "mttr_hrs": 53.2,
+        "cost_kusd": 273.4,
+        "recurrencePrevented": true,
+        "method": "Fishbone"
+      },
+      {
+        "id": "RCFA-2026-009",
+        "asset": "P-203",
+        "unit": "VDU",
+        "date": "2025-10-17",
+        "status": "Closed",
+        "mttd_hrs": 2.6,
+        "mttr_hrs": 16.6,
+        "cost_kusd": 827.6,
+        "recurrencePrevented": true,
+        "method": "RCFA"
+      },
+      {
+        "id": "RCFA-2026-010",
+        "asset": "C-207",
+        "unit": "VDU",
+        "date": "2025-12-28",
+        "status": "Closed",
+        "mttd_hrs": 5.1,
+        "mttr_hrs": 25.9,
+        "cost_kusd": 931.7,
+        "recurrencePrevented": false,
+        "method": "Fishbone"
+      },
+      {
+        "id": "RCFA-2026-011",
+        "asset": "H-208",
+        "unit": "VDU",
+        "date": "2026-03-01",
+        "status": "Closed",
+        "mttd_hrs": 3.9,
+        "mttr_hrs": 21.1,
+        "cost_kusd": 1070.6,
+        "recurrencePrevented": true,
+        "method": "Fishbone"
+      },
+      {
+        "id": "RCFA-2026-012",
+        "asset": "K-302",
+        "unit": "HCU",
+        "date": "2025-12-15",
+        "status": "Closed",
+        "mttd_hrs": 3.0,
+        "mttr_hrs": 30.5,
+        "cost_kusd": 63.0,
+        "recurrencePrevented": true,
+        "method": "RCFA"
+      }
+    ],
+    "rpnHistogram": [
+      {
+        "bin": "0-60",
+        "count": 3
+      },
+      {
+        "bin": "60-120",
+        "count": 1
+      },
+      {
+        "bin": "120-200",
+        "count": 5
+      },
+      {
+        "bin": "200-280",
+        "count": 5
+      },
+      {
+        "bin": "280-400",
+        "count": 3
+      },
+      {
+        "bin": "400+",
+        "count": 1
+      }
+    ]
+  },
+  "strategy": {
+    "matrix": [
+      {
+        "tag": "P-104",
+        "asset": "Pump · Reflux",
+        "unit": "CDU",
+        "criticality": "B",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": 33.1,
+        "delta_risk_pct": -16.2
+      },
+      {
+        "tag": "P-106",
+        "asset": "Pump · Reflux",
+        "unit": "CDU",
+        "criticality": "B",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": 215.9,
+        "delta_risk_pct": -20.4
+      },
+      {
+        "tag": "E-107",
+        "asset": "Exchanger · Feed/effluent",
+        "unit": "CDU",
+        "criticality": "B",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": 192.4,
+        "delta_risk_pct": -21.1
+      },
+      {
+        "tag": "E-108",
+        "asset": "Exchanger · Overhead condenser",
+        "unit": "CDU",
+        "criticality": "C",
+        "current": "CBM",
+        "recommended": "PdM",
+        "rationale": "Existing CBM lacks predictive horizon — deploy ML on vibration + process data.",
+        "delta_cost_kusd": 136.3,
+        "delta_risk_pct": -13.8
+      },
+      {
+        "tag": "E-109",
+        "asset": "Exchanger · Reboiler",
+        "unit": "CDU",
+        "criticality": "B",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": -6.5,
+        "delta_risk_pct": -10.3
+      },
+      {
+        "tag": "C-111",
+        "asset": "Column · Splitter",
+        "unit": "CDU",
+        "criticality": "B",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": 31.1,
+        "delta_risk_pct": -20.6
+      },
+      {
+        "tag": "C-112",
+        "asset": "Column · Splitter",
+        "unit": "CDU",
+        "criticality": "C",
+        "current": "CBM",
+        "recommended": "PdM",
+        "rationale": "Existing CBM lacks predictive horizon — deploy ML on vibration + process data.",
+        "delta_cost_kusd": 154.0,
+        "delta_risk_pct": -4.2
+      },
+      {
+        "tag": "H-113",
+        "asset": "FiredHeater · Vacuum heater",
+        "unit": "CDU",
+        "criticality": "B",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": 102.4,
+        "delta_risk_pct": -8.5
+      },
+      {
+        "tag": "D-114",
+        "asset": "Drum · Reflux drum",
+        "unit": "CDU",
+        "criticality": "C",
+        "current": "CBM",
+        "recommended": "PdM",
+        "rationale": "Existing CBM lacks predictive horizon — deploy ML on vibration + process data.",
+        "delta_cost_kusd": 32.2,
+        "delta_risk_pct": -15.6
+      },
+      {
+        "tag": "P-201",
+        "asset": "Pump · Boiler feedwater",
+        "unit": "VDU",
+        "criticality": "A",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": 57.4,
+        "delta_risk_pct": -18.0
+      },
+      {
+        "tag": "P-202",
+        "asset": "Pump · Cooling water",
+        "unit": "VDU",
+        "criticality": "B",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": 76.5,
+        "delta_risk_pct": -20.0
+      },
+      {
+        "tag": "P-203",
+        "asset": "Pump · Slurry transfer",
+        "unit": "VDU",
+        "criticality": "B",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": 33.7,
+        "delta_risk_pct": -4.7
+      },
+      {
+        "tag": "C-207",
+        "asset": "Column · Side stripper",
+        "unit": "VDU",
+        "criticality": "B",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": -3.4,
+        "delta_risk_pct": -6.2
+      },
+      {
+        "tag": "H-208",
+        "asset": "FiredHeater · Charge heater",
+        "unit": "VDU",
+        "criticality": "B",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": 193.8,
+        "delta_risk_pct": -8.8
+      },
+      {
+        "tag": "K-301",
+        "asset": "Compressor · Make-up H2",
+        "unit": "HCU",
+        "criticality": "C",
+        "current": "CBM",
+        "recommended": "PdM",
+        "rationale": "Existing CBM lacks predictive horizon — deploy ML on vibration + process data.",
+        "delta_cost_kusd": -66.5,
+        "delta_risk_pct": -7.8
+      },
+      {
+        "tag": "K-302",
+        "asset": "Compressor · Reactor effluent",
+        "unit": "HCU",
+        "criticality": "B",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": 70.6,
+        "delta_risk_pct": -9.0
+      },
+      {
+        "tag": "P-303",
+        "asset": "Pump · Cooling water",
+        "unit": "HCU",
+        "criticality": "C",
+        "current": "CBM",
+        "recommended": "PdM",
+        "rationale": "Existing CBM lacks predictive horizon — deploy ML on vibration + process data.",
+        "delta_cost_kusd": 124.6,
+        "delta_risk_pct": -5.4
+      },
+      {
+        "tag": "P-304",
+        "asset": "Pump · Crude charge",
+        "unit": "HCU",
+        "criticality": "B",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": 144.0,
+        "delta_risk_pct": -13.7
+      },
+      {
+        "tag": "P-305",
+        "asset": "Pump · Bottoms",
+        "unit": "HCU",
+        "criticality": "A",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": -68.4,
+        "delta_risk_pct": -5.7
+      },
+      {
+        "tag": "E-307",
+        "asset": "Exchanger · Overhead condenser",
+        "unit": "HCU",
+        "criticality": "B",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": 31.0,
+        "delta_risk_pct": -7.9
+      },
+      {
+        "tag": "E-308",
+        "asset": "Exchanger · Overhead condenser",
+        "unit": "HCU",
+        "criticality": "A",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": 72.6,
+        "delta_risk_pct": -14.9
+      },
+      {
+        "tag": "H-309",
+        "asset": "FiredHeater · Charge heater",
+        "unit": "HCU",
+        "criticality": "C",
+        "current": "CBM",
+        "recommended": "PdM",
+        "rationale": "Existing CBM lacks predictive horizon — deploy ML on vibration + process data.",
+        "delta_cost_kusd": -18.7,
+        "delta_risk_pct": -9.6
+      },
+      {
+        "tag": "K-401",
+        "asset": "Compressor · Recycle gas",
+        "unit": "FCC",
+        "criticality": "C",
+        "current": "CBM",
+        "recommended": "PdM",
+        "rationale": "Existing CBM lacks predictive horizon — deploy ML on vibration + process data.",
+        "delta_cost_kusd": 105.1,
+        "delta_risk_pct": -16.8
+      },
+      {
+        "tag": "P-402",
+        "asset": "Pump · Crude charge",
+        "unit": "FCC",
+        "criticality": "B",
+        "current": "PdM",
+        "recommended": "PdM",
+        "rationale": "Already PdM — re-train models with last 18 months of failure data.",
+        "delta_cost_kusd": 140.5,
+        "delta_risk_pct": -14.1
+      }
+    ],
+    "workOrders": [
+      {
+        "id": "WO-1003",
+        "asset": "D-114",
+        "unit": "CDU",
+        "type": "Insp",
+        "priority": 2,
+        "description": "API 510 inspection — Drum · Reflux drum",
+        "status": "Done",
+        "planned": "2026-05-11",
+        "actual": "2026-05-13",
+        "planned_hrs": 3.6,
+        "actual_hrs": 4.1,
+        "craft": "Rotating Equipment",
+        "system": "AVEVA APM"
+      },
+      {
+        "id": "WO-1004",
+        "asset": "E-505",
+        "unit": "Reformer",
+        "type": "CM",
+        "priority": 4,
+        "description": "Repair: NONE on Exchanger · Feed/effluent",
+        "status": "Scheduled",
+        "planned": "2026-05-30",
+        "actual": "2026-06-04",
+        "planned_hrs": 15.0,
+        "actual_hrs": 14.8,
+        "craft": "Mechanical",
+        "system": "Aspen Mtell"
+      },
+      {
+        "id": "WO-1005",
+        "asset": "P-601",
+        "unit": "Alkylation",
+        "type": "PdM",
+        "priority": 3,
+        "description": "Vibration spectral analysis — Pump · Bottoms",
+        "status": "Scheduled",
+        "planned": "2026-05-26",
+        "actual": "2026-05-31",
+        "planned_hrs": 11.9,
+        "actual_hrs": 14.9,
+        "craft": "Operator",
+        "system": "SAP PM"
+      },
+      {
+        "id": "WO-1006",
+        "asset": "P-702",
+        "unit": "HDS",
+        "type": "CM",
+        "priority": 3,
+        "description": "Repair: NONE on Pump · Reflux",
+        "status": "Done",
+        "planned": "2026-05-14",
+        "actual": "2026-05-20",
+        "planned_hrs": 27.5,
+        "actual_hrs": 36.3,
+        "craft": "Rotating Equipment",
+        "system": "AVEVA APM"
+      },
+      {
+        "id": "WO-1007",
+        "asset": "P-601",
+        "unit": "Alkylation",
+        "type": "PdM",
+        "priority": 4,
+        "description": "Vibration spectral analysis — Pump · Bottoms",
+        "status": "Open",
+        "planned": "2026-05-21",
+        "actual": "2026-05-20",
+        "planned_hrs": 21.9,
+        "actual_hrs": 30.2,
+        "craft": "Operator",
+        "system": "IBM Maximo"
+      },
+      {
+        "id": "WO-1008",
+        "asset": "P-104",
+        "unit": "CDU",
+        "type": "PdM",
+        "priority": 2,
+        "description": "Vibration spectral analysis — Pump · Reflux",
+        "status": "InProgress",
+        "planned": "2026-06-08",
+        "actual": "2026-06-09",
+        "planned_hrs": 13.4,
+        "actual_hrs": 12.3,
+        "craft": "Inspector",
+        "system": "IBM Maximo"
+      },
+      {
+        "id": "WO-1009",
+        "asset": "P-502",
+        "unit": "Reformer",
+        "type": "PdM",
+        "priority": 2,
+        "description": "Vibration spectral analysis — Pump · Slurry transfer",
+        "status": "Scheduled",
+        "planned": "2026-06-02",
+        "actual": "2026-06-06",
+        "planned_hrs": 6.4,
+        "actual_hrs": 8.9,
+        "craft": "Operator",
+        "system": "SAP PM"
+      },
+      {
+        "id": "WO-1010",
+        "asset": "P-105",
+        "unit": "CDU",
+        "type": "PdM",
+        "priority": 2,
+        "description": "Vibration spectral analysis — Pump · Hot oil circ.",
+        "status": "Done",
+        "planned": "2026-05-27",
+        "actual": "2026-05-29",
+        "planned_hrs": 6.0,
+        "actual_hrs": 7.4,
+        "craft": "E&I",
+        "system": "IBM Maximo"
+      },
+      {
+        "id": "WO-1011",
+        "asset": "E-107",
+        "unit": "CDU",
+        "type": "Insp",
+        "priority": 1,
+        "description": "API 510 inspection — Exchanger · Feed/effluent",
+        "status": "InProgress",
+        "planned": "2026-05-21",
+        "actual": "2026-05-21",
+        "planned_hrs": 18.9,
+        "actual_hrs": 21.7,
+        "craft": "E&I",
+        "system": "AVEVA APM"
+      },
+      {
+        "id": "WO-1012",
+        "asset": "C-112",
+        "unit": "CDU",
+        "type": "PdM",
+        "priority": 1,
+        "description": "Vibration spectral analysis — Column · Splitter",
+        "status": "Done",
+        "planned": "2026-06-08",
+        "actual": "2026-06-12",
+        "planned_hrs": 25.5,
+        "actual_hrs": 0.0,
+        "craft": "Mechanical",
+        "system": "SAP PM"
+      },
+      {
+        "id": "WO-1013",
+        "asset": "H-113",
+        "unit": "CDU",
+        "type": "CM",
+        "priority": 2,
+        "description": "Repair: VAL-STICK on FiredHeater · Vacuum heater",
+        "status": "Open",
+        "planned": "2026-06-01",
+        "actual": "2026-06-03",
+        "planned_hrs": 21.8,
+        "actual_hrs": 0.0,
+        "craft": "Inspector",
+        "system": "Aspen Mtell"
+      },
+      {
+        "id": "WO-1014",
+        "asset": "P-304",
+        "unit": "HCU",
+        "type": "PdM",
+        "priority": 4,
+        "description": "Vibration spectral analysis — Pump · Crude charge",
+        "status": "Done",
+        "planned": "2026-05-20",
+        "actual": "2026-05-21",
+        "planned_hrs": 19.4,
+        "actual_hrs": 20.5,
+        "craft": "Inspector",
+        "system": "AVEVA APM"
+      },
+      {
+        "id": "WO-1015",
+        "asset": "P-305",
+        "unit": "HCU",
+        "type": "Insp",
+        "priority": 1,
+        "description": "API 510 inspection — Pump · Bottoms",
+        "status": "Open",
+        "planned": "2026-05-29",
+        "actual": "2026-06-03",
+        "planned_hrs": 4.8,
+        "actual_hrs": 6.0,
+        "craft": "Rotating Equipment",
+        "system": "IBM Maximo"
+      },
+      {
+        "id": "WO-1016",
+        "asset": "P-201",
+        "unit": "VDU",
+        "type": "Insp",
+        "priority": 1,
+        "description": "API 510 inspection — Pump · Boiler feedwater",
+        "status": "Backlog",
+        "planned": "2026-05-21",
+        "actual": "2026-05-22",
+        "planned_hrs": 7.3,
+        "actual_hrs": 10.2,
+        "craft": "E&I",
+        "system": "AVEVA APM"
+      },
+      {
+        "id": "WO-1017",
+        "asset": "E-406",
+        "unit": "FCC",
+        "type": "PM",
+        "priority": 3,
+        "description": "Quarterly PM — Exchanger · Feed/effluent",
+        "status": "Done",
+        "planned": "2026-06-02",
+        "actual": "2026-06-06",
+        "planned_hrs": 14.7,
+        "actual_hrs": 14.7,
+        "craft": "E&I",
+        "system": "SAP PM"
+      },
+      {
+        "id": "WO-1018",
+        "asset": "E-205",
+        "unit": "VDU",
+        "type": "CM",
+        "priority": 3,
+        "description": "Repair: NONE on Exchanger · Overhead condenser",
+        "status": "InProgress",
+        "planned": "2026-06-14",
+        "actual": "2026-06-15",
+        "planned_hrs": 14.1,
+        "actual_hrs": 16.6,
+        "craft": "Mechanical",
+        "system": "Aspen Mtell"
+      },
+      {
+        "id": "WO-1019",
+        "asset": "P-902",
+        "unit": "Utilities",
+        "type": "PM",
+        "priority": 1,
+        "description": "Quarterly PM — Pump · Boiler feedwater",
+        "status": "Backlog",
+        "planned": "2026-06-01",
+        "actual": "2026-06-07",
+        "planned_hrs": 23.2,
+        "actual_hrs": 0.0,
+        "craft": "Mechanical",
+        "system": "SAP PM"
+      },
+      {
+        "id": "WO-1020",
+        "asset": "E-802",
+        "unit": "Sulfur",
+        "type": "Insp",
+        "priority": 4,
+        "description": "API 510 inspection — Exchanger · Feed/effluent",
+        "status": "Backlog",
+        "planned": "2026-06-15",
+        "actual": "2026-06-14",
+        "planned_hrs": 22.9,
+        "actual_hrs": 31.5,
+        "craft": "Mechanical",
+        "system": "IBM Maximo"
+      },
+      {
+        "id": "WO-1021",
+        "asset": "K-501",
+        "unit": "Reformer",
+        "type": "PM",
+        "priority": 3,
+        "description": "Quarterly PM — Compressor · Reactor effluent",
+        "status": "Open",
+        "planned": "2026-05-18",
+        "actual": "2026-05-16",
+        "planned_hrs": 12.5,
+        "actual_hrs": 0.0,
+        "craft": "Mechanical",
+        "system": "SAP PM"
+      },
+      {
+        "id": "WO-1022",
+        "asset": "P-202",
+        "unit": "VDU",
+        "type": "CM",
+        "priority": 4,
+        "description": "Repair: FOULING on Pump · Cooling water",
+        "status": "Scheduled",
+        "planned": "2026-05-31",
+        "actual": "2026-05-31",
+        "planned_hrs": 26.9,
+        "actual_hrs": 0.0,
+        "craft": "Inspector",
+        "system": "IBM Maximo"
+      },
+      {
+        "id": "WO-1023",
+        "asset": "K-501",
+        "unit": "Reformer",
+        "type": "Insp",
+        "priority": 2,
+        "description": "API 510 inspection — Compressor · Reactor effluent",
+        "status": "Open",
+        "planned": "2026-06-05",
+        "actual": "2026-06-03",
+        "planned_hrs": 8.9,
+        "actual_hrs": 0.0,
+        "craft": "Operator",
+        "system": "Aspen Mtell"
+      },
+      {
+        "id": "WO-1024",
+        "asset": "E-603",
+        "unit": "Alkylation",
+        "type": "PM",
+        "priority": 1,
+        "description": "Quarterly PM — Exchanger · Overhead condenser",
+        "status": "Backlog",
+        "planned": "2026-06-09",
+        "actual": "2026-06-15",
+        "planned_hrs": 15.2,
+        "actual_hrs": 0.0,
+        "craft": "Inspector",
+        "system": "IBM Maximo"
+      },
+      {
+        "id": "WO-1025",
+        "asset": "E-407",
+        "unit": "FCC",
+        "type": "CM",
+        "priority": 1,
+        "description": "Repair: NONE on Exchanger · Crude preheat",
+        "status": "InProgress",
+        "planned": "2026-05-25",
+        "actual": "2026-05-31",
+        "planned_hrs": 9.3,
+        "actual_hrs": 11.7,
+        "craft": "Operator",
+        "system": "IBM Maximo"
+      },
+      {
+        "id": "WO-1026",
+        "asset": "P-202",
+        "unit": "VDU",
+        "type": "PdM",
+        "priority": 1,
+        "description": "Vibration spectral analysis — Pump · Cooling water",
+        "status": "Open",
+        "planned": "2026-06-15",
+        "actual": "2026-06-18",
+        "planned_hrs": 17.5,
+        "actual_hrs": 19.3,
+        "craft": "Inspector",
+        "system": "Aspen Mtell"
+      },
+      {
+        "id": "WO-1027",
+        "asset": "P-101",
+        "unit": "CDU",
+        "type": "PM",
+        "priority": 3,
+        "description": "Quarterly PM — Pump · Crude charge",
+        "status": "Open",
+        "planned": "2026-05-25",
+        "actual": "2026-05-26",
+        "planned_hrs": 9.2,
+        "actual_hrs": 10.5,
+        "craft": "Rotating Equipment",
+        "system": "IBM Maximo"
+      },
+      {
+        "id": "WO-1028",
+        "asset": "P-105",
+        "unit": "CDU",
+        "type": "PM",
+        "priority": 4,
+        "description": "Quarterly PM — Pump · Hot oil circ.",
+        "status": "Backlog",
+        "planned": "2026-05-23",
+        "actual": "2026-05-29",
+        "planned_hrs": 25.4,
+        "actual_hrs": 22.1,
+        "craft": "Mechanical",
+        "system": "IBM Maximo"
+      },
+      {
+        "id": "WO-1029",
+        "asset": "M-904",
+        "unit": "Utilities",
+        "type": "PM",
+        "priority": 2,
+        "description": "Quarterly PM — Motor · Booster",
+        "status": "Open",
+        "planned": "2026-05-13",
+        "actual": "2026-05-15",
+        "planned_hrs": 6.8,
+        "actual_hrs": 0.0,
+        "craft": "Rotating Equipment",
+        "system": "SAP PM"
+      },
+      {
+        "id": "WO-1030",
+        "asset": "P-903",
+        "unit": "Utilities",
+        "type": "PdM",
+        "priority": 4,
+        "description": "Vibration spectral analysis — Pump · Bottoms",
+        "status": "Open",
+        "planned": "2026-05-26",
+        "actual": "2026-05-25",
+        "planned_hrs": 16.5,
+        "actual_hrs": 18.9,
+        "craft": "Operator",
+        "system": "AVEVA APM"
+      },
+      {
+        "id": "WO-1031",
+        "asset": "E-308",
+        "unit": "HCU",
+        "type": "Insp",
+        "priority": 4,
+        "description": "API 510 inspection — Exchanger · Overhead condenser",
+        "status": "Done",
+        "planned": "2026-06-13",
+        "actual": "2026-06-17",
+        "planned_hrs": 4.7,
+        "actual_hrs": 0.0,
+        "craft": "Operator",
+        "system": "SAP PM"
+      },
+      {
+        "id": "WO-1032",
+        "asset": "P-801",
+        "unit": "Sulfur",
+        "type": "PdM",
+        "priority": 3,
+        "description": "Vibration spectral analysis — Pump · Hot oil circ.",
+        "status": "Done",
+        "planned": "2026-06-18",
+        "actual": "2026-06-18",
+        "planned_hrs": 8.5,
+        "actual_hrs": 9.6,
+        "craft": "Rotating Equipment",
+        "system": "IBM Maximo"
+      },
+      {
+        "id": "WO-1033",
+        "asset": "P-902",
+        "unit": "Utilities",
+        "type": "CM",
+        "priority": 2,
+        "description": "Repair: NONE on Pump · Boiler feedwater",
+        "status": "Done",
+        "planned": "2026-05-15",
+        "actual": "2026-05-13",
+        "planned_hrs": 4.4,
+        "actual_hrs": 6.1,
+        "craft": "E&I",
+        "system": "AVEVA APM"
+      },
+      {
+        "id": "WO-1034",
+        "asset": "K-301",
+        "unit": "HCU",
+        "type": "PM",
+        "priority": 4,
+        "description": "Quarterly PM — Compressor · Make-up H2",
+        "status": "Done",
+        "planned": "2026-06-10",
+        "actual": "2026-06-16",
+        "planned_hrs": 6.0,
+        "actual_hrs": 5.4,
+        "craft": "Operator",
+        "system": "AVEVA APM"
+      },
+      {
+        "id": "WO-1035",
+        "asset": "H-506",
+        "unit": "Reformer",
+        "type": "CM",
+        "priority": 3,
+        "description": "Repair: NONE on FiredHeater · Vacuum heater",
+        "status": "Backlog",
+        "planned": "2026-05-15",
+        "actual": "2026-05-13",
+        "planned_hrs": 8.6,
+        "actual_hrs": 8.5,
+        "craft": "Operator",
+        "system": "IBM Maximo"
+      },
+      {
+        "id": "WO-1036",
+        "asset": "V-409",
+        "unit": "FCC",
+        "type": "PM",
+        "priority": 1,
+        "description": "Quarterly PM — Valve · Pressure control",
+        "status": "Scheduled",
+        "planned": "2026-06-13",
+        "actual": "2026-06-11",
+        "planned_hrs": 11.2,
+        "actual_hrs": 13.9,
+        "craft": "Inspector",
+        "system": "IBM Maximo"
+      },
+      {
+        "id": "WO-1037",
+        "asset": "M-904",
+        "unit": "Utilities",
+        "type": "PdM",
+        "priority": 3,
+        "description": "Vibration spectral analysis — Motor · Booster",
+        "status": "Open",
+        "planned": "2026-05-17",
+        "actual": "2026-05-16",
+        "planned_hrs": 2.6,
+        "actual_hrs": 2.4,
+        "craft": "Inspector",
+        "system": "AVEVA APM"
+      },
+      {
+        "id": "WO-1038",
+        "asset": "E-206",
+        "unit": "VDU",
+        "type": "Insp",
+        "priority": 3,
+        "description": "API 510 inspection — Exchanger · Reboiler",
+        "status": "Done",
+        "planned": "2026-06-03",
+        "actual": "2026-06-01",
+        "planned_hrs": 17.5,
+        "actual_hrs": 0.0,
+        "craft": "Mechanical",
+        "system": "Aspen Mtell"
+      },
+      {
+        "id": "WO-1039",
+        "asset": "E-405",
+        "unit": "FCC",
+        "type": "CM",
+        "priority": 3,
+        "description": "Repair: MISALIGN on Exchanger · Feed/effluent",
+        "status": "InProgress",
+        "planned": "2026-06-07",
+        "actual": "2026-06-12",
+        "planned_hrs": 8.9,
+        "actual_hrs": 9.6,
+        "craft": "E&I",
+        "system": "SAP PM"
+      },
+      {
+        "id": "WO-1040",
+        "asset": "P-104",
+        "unit": "CDU",
+        "type": "CM",
+        "priority": 3,
+        "description": "Repair: MS-FAIL on Pump · Reflux",
+        "status": "Scheduled",
+        "planned": "2026-05-23",
+        "actual": "2026-05-24",
+        "planned_hrs": 20.7,
+        "actual_hrs": 22.2,
+        "craft": "Mechanical",
+        "system": "IBM Maximo"
+      }
+    ],
+    "backlog": [
+      {
+        "week": "W01",
+        "planned_hrs": 975,
+        "executed_hrs": 841,
+        "ratio": 0.86,
+        "backlog_weeks": 3.6
+      },
+      {
+        "week": "W02",
+        "planned_hrs": 981,
+        "executed_hrs": 872,
+        "ratio": 0.89,
+        "backlog_weeks": 4.3
+      },
+      {
+        "week": "W03",
+        "planned_hrs": 898,
+        "executed_hrs": 936,
+        "ratio": 1.04,
+        "backlog_weeks": 4.5
+      },
+      {
+        "week": "W04",
+        "planned_hrs": 963,
+        "executed_hrs": 973,
+        "ratio": 1.01,
+        "backlog_weeks": 3.7
+      },
+      {
+        "week": "W05",
+        "planned_hrs": 786,
+        "executed_hrs": 868,
+        "ratio": 1.1,
+        "backlog_weeks": 4.4
+      },
+      {
+        "week": "W06",
+        "planned_hrs": 1040,
+        "executed_hrs": 886,
+        "ratio": 0.85,
+        "backlog_weeks": 3.4
+      },
+      {
+        "week": "W07",
+        "planned_hrs": 968,
+        "executed_hrs": 870,
+        "ratio": 0.9,
+        "backlog_weeks": 4.1
+      },
+      {
+        "week": "W08",
+        "planned_hrs": 1108,
+        "executed_hrs": 901,
+        "ratio": 0.81,
+        "backlog_weeks": 5.5
+      },
+      {
+        "week": "W09",
+        "planned_hrs": 1093,
+        "executed_hrs": 919,
+        "ratio": 0.84,
+        "backlog_weeks": 4.6
+      },
+      {
+        "week": "W10",
+        "planned_hrs": 977,
+        "executed_hrs": 837,
+        "ratio": 0.86,
+        "backlog_weeks": 3.5
+      },
+      {
+        "week": "W11",
+        "planned_hrs": 1028,
+        "executed_hrs": 804,
+        "ratio": 0.78,
+        "backlog_weeks": 5.4
+      },
+      {
+        "week": "W12",
+        "planned_hrs": 971,
+        "executed_hrs": 891,
+        "ratio": 0.92,
+        "backlog_weeks": 3.2
+      },
+      {
+        "week": "W13",
+        "planned_hrs": 963,
+        "executed_hrs": 868,
+        "ratio": 0.9,
+        "backlog_weeks": 4.0
+      }
+    ],
+    "distribution": [
+      {
+        "type": "PdM",
+        "count": 32
+      },
+      {
+        "type": "CBM",
+        "count": 18
+      },
+      {
+        "type": "PM",
+        "count": 24
+      },
+      {
+        "type": "Inspect",
+        "count": 9
+      },
+      {
+        "type": "RTF",
+        "count": 7
+      }
+    ],
+    "connectors": [
+      {
+        "name": "SAP PM (S/4 HANA)",
+        "type": "EAM",
+        "status": "Connected",
+        "records": 8420,
+        "lastSync": "13 min ago"
+      },
+      {
+        "name": "IBM Maximo 7.6.1",
+        "type": "EAM",
+        "status": "Connected",
+        "records": 4612,
+        "lastSync": "21 min ago"
+      },
+      {
+        "name": "AVEVA APM 2024",
+        "type": "APM",
+        "status": "Connected",
+        "records": 2104,
+        "lastSync": "8 min ago"
+      },
+      {
+        "name": "Aspen Mtell",
+        "type": "APM",
+        "status": "Pending",
+        "records": 0,
+        "lastSync": "—"
+      },
+      {
+        "name": "OSIsoft PI Historian",
+        "type": "Historian",
+        "status": "Connected",
+        "records": 1240000,
+        "lastSync": "real-time"
+      },
+      {
+        "name": "GE Predix APM",
+        "type": "APM",
+        "status": "Configured",
+        "records": 740,
+        "lastSync": "—"
+      }
+    ],
+    "costBreakdown": [
+      {
+        "category": "CDU",
+        "pm": 1.4,
+        "pdm": 0.9,
+        "cm": 2.1
+      },
+      {
+        "category": "VDU",
+        "pm": 0.9,
+        "pdm": 0.5,
+        "cm": 1.1
+      },
+      {
+        "category": "FCC",
+        "pm": 1.8,
+        "pdm": 1.3,
+        "cm": 3.8
+      },
+      {
+        "category": "HCU",
+        "pm": 1.2,
+        "pdm": 1.1,
+        "cm": 2.4
+      },
+      {
+        "category": "Reformer",
+        "pm": 0.8,
+        "pdm": 0.7,
+        "cm": 1.6
+      },
+      {
+        "category": "Alkylation",
+        "pm": 0.6,
+        "pdm": 0.3,
+        "cm": 0.9
+      },
+      {
+        "category": "HDS",
+        "pm": 0.7,
+        "pdm": 0.4,
+        "cm": 1.0
+      },
+      {
+        "category": "Utilities",
+        "pm": 0.5,
+        "pdm": 0.2,
+        "cm": 0.6
+      }
+    ]
+  },
+  "roadmap": {
+    "pillars": [
+      {
+        "id": "P1",
+        "name": "Asset Availability",
+        "l1Goal": "Achieve top-quartile reliability across all process units",
+        "metric": "MTBF (hours)",
+        "target": "≥ 5,000",
+        "current": "4,320",
+        "status": "On Track",
+        "owner": "VP Operations"
+      },
+      {
+        "id": "P2",
+        "name": "Maintenance Productivity",
+        "l1Goal": "Reduce unit-rate maintenance cost by 18 % over 24 months",
+        "metric": "$/bbl",
+        "target": "≤ 0.46",
+        "current": "0.54",
+        "status": "On Track",
+        "owner": "VP Maintenance"
+      },
+      {
+        "id": "P3",
+        "name": "Process Safety",
+        "l1Goal": "Eliminate Tier 1 / Tier 2 process safety events",
+        "metric": "PSE rate",
+        "target": "0",
+        "current": "1 YTD",
+        "status": "At Risk",
+        "owner": "VP HSE"
+      },
+      {
+        "id": "P4",
+        "name": "Carbon Intensity",
+        "l1Goal": "Reduce Scope 1 by 12 % via reliability-driven energy savings",
+        "metric": "kt CO₂e",
+        "target": "≤ 290",
+        "current": "318.5",
+        "status": "On Track",
+        "owner": "VP Sustainability"
+      },
+      {
+        "id": "P5",
+        "name": "Digital Maturity",
+        "l1Goal": "Move from L2 to L4 on industry digital reliability index",
+        "metric": "Level (1-5)",
+        "target": "L4",
+        "current": "L3",
+        "status": "On Track",
+        "owner": "CIO / Reliability Architect"
+      }
+    ],
+    "initiatives": [
+      {
+        "id": "I-01",
+        "name": "PdM expansion — Critical pumps",
+        "pillar": "P1",
+        "status": "Executing",
+        "owner": "RE Lead",
+        "startQuarter": "FY26-Q3",
+        "finishQuarter": "FY27-Q2",
+        "value_musd": 14.0,
+        "spend_musd": 3.8,
+        "progress_pct": 38
+      },
+      {
+        "id": "I-02",
+        "name": "Maximo → SAP PM data harmonisation",
+        "pillar": "P2",
+        "status": "Executing",
+        "owner": "EAM Director",
+        "startQuarter": "FY26-Q2",
+        "finishQuarter": "FY27-Q1",
+        "value_musd": 6.5,
+        "spend_musd": 2.4,
+        "progress_pct": 62
+      },
+      {
+        "id": "I-03",
+        "name": "Asset criticality re-baseline (API 580)",
+        "pillar": "P3",
+        "status": "Closed",
+        "owner": "Reliability Mgr",
+        "startQuarter": "FY26-Q1",
+        "finishQuarter": "FY26-Q3",
+        "value_musd": 3.2,
+        "spend_musd": 1.1,
+        "progress_pct": 100
+      },
+      {
+        "id": "I-04",
+        "name": "Compressor anti-surge MPC retrofit",
+        "pillar": "P3",
+        "status": "Planning",
+        "owner": "APC Lead",
+        "startQuarter": "FY27-Q1",
+        "finishQuarter": "FY27-Q4",
+        "value_musd": 5.6,
+        "spend_musd": 0.4,
+        "progress_pct": 10
+      },
+      {
+        "id": "I-05",
+        "name": "Fired heater fitness-for-service",
+        "pillar": "P3",
+        "status": "Executing",
+        "owner": "Inspection Mgr",
+        "startQuarter": "FY26-Q2",
+        "finishQuarter": "FY27-Q1",
+        "value_musd": 4.0,
+        "spend_musd": 1.6,
+        "progress_pct": 44
+      },
+      {
+        "id": "I-06",
+        "name": "Energy-loss diagnostic on rotating fleet",
+        "pillar": "P4",
+        "status": "Executing",
+        "owner": "Energy Lead",
+        "startQuarter": "FY26-Q3",
+        "finishQuarter": "FY27-Q2",
+        "value_musd": 7.2,
+        "spend_musd": 2.0,
+        "progress_pct": 32
+      },
+      {
+        "id": "I-07",
+        "name": "Digital twin — CDU + FCC reactor",
+        "pillar": "P5",
+        "status": "Executing",
+        "owner": "Digital Lead",
+        "startQuarter": "FY26-Q3",
+        "finishQuarter": "FY27-Q4",
+        "value_musd": 11.5,
+        "spend_musd": 3.1,
+        "progress_pct": 26
+      },
+      {
+        "id": "I-08",
+        "name": "Operator condition-monitoring app",
+        "pillar": "P5",
+        "status": "Planning",
+        "owner": "Field Ops Mgr",
+        "startQuarter": "FY27-Q1",
+        "finishQuarter": "FY27-Q4",
+        "value_musd": 2.8,
+        "spend_musd": 0.2,
+        "progress_pct": 5
+      }
+    ],
+    "milestones": [
+      {
+        "id": "M-01",
+        "label": "Baseline criticality complete",
+        "date": "2026-03-15",
+        "status": "Done",
+        "pillar": "P3"
+      },
+      {
+        "id": "M-02",
+        "label": "PdM coverage > 65 %",
+        "date": "2026-06-30",
+        "status": "OnTrack",
+        "pillar": "P1"
+      },
+      {
+        "id": "M-03",
+        "label": "EAM harmonisation pilot live",
+        "date": "2026-08-31",
+        "status": "OnTrack",
+        "pillar": "P2"
+      },
+      {
+        "id": "M-04",
+        "label": "Anti-surge MPC FEED approved",
+        "date": "2026-10-15",
+        "status": "AtRisk",
+        "pillar": "P3"
+      },
+      {
+        "id": "M-05",
+        "label": "Digital twin Phase 1 live (CDU)",
+        "date": "2026-12-01",
+        "status": "OnTrack",
+        "pillar": "P5"
+      },
+      {
+        "id": "M-06",
+        "label": "Scope 1 reduction 5 % YoY confirmed",
+        "date": "2027-01-31",
+        "status": "OnTrack",
+        "pillar": "P4"
+      },
+      {
+        "id": "M-07",
+        "label": "Achieve L4 digital maturity",
+        "date": "2027-09-30",
+        "status": "OnTrack",
+        "pillar": "P5"
+      }
+    ],
+    "xmatrix": {
+      "strategic": [
+        "Asset availability ≥ top-quartile",
+        "Cut maintenance $/bbl 18 %",
+        "Zero Tier-1 / Tier-2 PSE",
+        "Scope 1 −12 %",
+        "Digital maturity L2 → L4"
+      ],
+      "tactical": [
+        "PdM expansion",
+        "EAM harmonisation",
+        "Criticality re-baseline",
+        "Anti-surge MPC",
+        "FFS programme",
+        "Energy diagnostic",
+        "Digital twin CDU+FCC",
+        "Operator app"
+      ],
+      "kpis": [
+        "MTBF +50 %",
+        "$/bbl −18 %",
+        "PSE = 0",
+        "kt CO₂e −12 %",
+        "L4 maturity",
+        "PdM 65 → 90 %",
+        "Schedule attain. 92 %"
+      ],
+      "owners": [
+        "VP Operations",
+        "VP Maintenance",
+        "VP HSE",
+        "VP Sustainability",
+        "CIO / RA",
+        "RE Lead",
+        "Reliability Mgr"
+      ],
+      "correlation": [
+        [
+          3,
+          2,
+          2,
+          2,
+          3,
+          1,
+          3,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          3,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          3
+        ]
+      ]
+    },
+    "valueWaterfall": [
+      {
+        "stage": "Year-0 baseline",
+        "value_musd": 0.0
+      },
+      {
+        "stage": "Criticality re-base",
+        "value_musd": 3.2
+      },
+      {
+        "stage": "PdM expansion",
+        "value_musd": 14.0
+      },
+      {
+        "stage": "EAM harmonisation",
+        "value_musd": 6.5
+      },
+      {
+        "stage": "FFS programme",
+        "value_musd": 4.0
+      },
+      {
+        "stage": "Anti-surge MPC",
+        "value_musd": 5.6
+      },
+      {
+        "stage": "Energy diagnostic",
+        "value_musd": 7.2
+      },
+      {
+        "stage": "Digital twin & app",
+        "value_musd": 14.3
+      },
+      {
+        "stage": "24-month total",
+        "value_musd": 54.8
+      }
+    ]
+  },
+  "methodology": [
+    {
+      "standard": "ISO 14224",
+      "scope": "Collection & exchange of reliability data for equipment",
+      "use": "Asset taxonomy, failure-mode codes, 5×5 criticality buckets used in the Asset Register."
+    },
+    {
+      "standard": "API 580 / 581",
+      "scope": "Risk-Based Inspection for pressure equipment",
+      "use": "Consequence × likelihood scoring drives the Criticality Matrix and inspection cadence."
+    },
+    {
+      "standard": "ISO 10816",
+      "scope": "Mechanical vibration severity zones for rotating machinery",
+      "use": "Alarm 0.30 in/s, Trip 0.45 in/s thresholds in the Digital Twin module."
+    },
+    {
+      "standard": "SAE J1739",
+      "scope": "Failure Mode & Effects Analysis (FMEA)",
+      "use": "Severity × Occurrence × Detection = RPN scoring on the FMEA workbench."
+    },
+    {
+      "standard": "SAE JA1011 / JA1012",
+      "scope": "Reliability-Centred Maintenance (RCM)",
+      "use": "Strategy decisions (RTF → PM → CBM → PdM) in Maintenance Strategy module."
+    },
+    {
+      "standard": "API 691",
+      "scope": "Risk-Based Machinery Management for rotating equipment",
+      "use": "Provides industry medians for MTBF/MTTR baselines and PdM coverage targets."
+    },
+    {
+      "standard": "API 610 / 660 / 617 / 560",
+      "scope": "Pumps, exchangers, compressors, fired heaters",
+      "use": "Equipment taxonomy and rated-vs-actual deviation in the Digital Twin."
+    },
+    {
+      "standard": "Prosci ADKAR",
+      "scope": "Individual-level change adoption",
+      "use": "Roadmap measures readiness across operators / craft / engineering."
+    },
+    {
+      "standard": "EPA eGRID 2024",
+      "scope": "Grid emission factor (lb CO₂e / kWh)",
+      "use": "Translates excess pump power into Scope-1-adjacent carbon waste in the Cockpit."
+    },
+    {
+      "standard": "Hoshin Kanri (Policy Deployment)",
+      "scope": "Cascading strategy → tactical → daily work",
+      "use": "X-matrix in the Transformation Roadmap aligns L1 goals with L2 initiatives."
+    }
+  ]
+}

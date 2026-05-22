@@ -1,26 +1,371 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Ink (foundation) */
+  --ink-900: #0e1311;
+  --ink-800: #1b2320;
+  --ink-700: #2a3431;
+  --ink-600: #475450;
+  --ink-500: #5e6b67;
+  --ink-400: #93a09b;
+  --ink-300: #bcc6c2;
+  --ink-200: #dce2df;
+  --ink-100: #ecefec;
+
+  /* Paper */
+  --paper: #f6f6f2;
+  --paper-2: #eceee7;
+  --paper-shell: #e8e8e2;
+
+  /* Sage (primary accent) */
+  --sage-50: #eaf1eb;
+  --sage-100: #d6e2d6;
+  --sage-200: #b8cdb7;
+  --sage-300: #8db28a;
+  --sage-400: #5e9460;
+  --sage-500: #3e7541;
+  --sage-600: #2c5a30;
+  --sage-700: #1f4123;
+
+  /* Mist (dark surface) */
+  --mist-100: #dce6e2;
+  --mist-200: #c2d2cc;
+  --mist-300: #a6bdb6;
+  --mist-deep: #2c403c;
+
+  /* Image-only accents */
+  --clay: #c9b8a6;
+  --clay-2: #e5dccf;
+  --lilac: #c8bedb;
+
+  /* Signal (sparingly) */
+  --signal-red: #d44a38;
+  --signal-amber: #e9a23b;
+  --signal-blue: #4f7db0;
+
+  /* Radii */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+
+  /* Shadows */
+  --sh-1: 0 1px 0 rgba(14, 19, 17, 0.04), 0 8px 24px rgba(14, 19, 17, 0.06);
+  --sh-2: 0 2px 0 rgba(14, 19, 17, 0.05), 0 14px 38px rgba(14, 19, 17, 0.10);
+
+  /* Fonts (wired via next/font in layout.tsx) */
+  --font-display: var(--font-display-sans), "Inter Tight", "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-mono-sans), "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--paper);
+  color: var(--ink-900);
+  font-family: var(--font-display);
+  font-feature-settings: "ss01", "ss02", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ====== Type scale (NEVER use h-* — Tailwind utility clobbers heights) ====== */
+.t-display {
+  font-size: clamp(48px, 6vw, 76px);
+  line-height: 0.96;
+  letter-spacing: -0.025em;
+  font-weight: 500;
+  font-family: var(--font-display);
+}
+.t-1 {
+  font-size: clamp(36px, 4vw, 56px);
+  line-height: 1.02;
+  letter-spacing: -0.022em;
+  font-weight: 500;
+  font-family: var(--font-display);
+}
+.t-2 {
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.06;
+  letter-spacing: -0.018em;
+  font-weight: 500;
+  font-family: var(--font-display);
+}
+.t-3 {
+  font-size: 28px;
+  line-height: 1.12;
+  letter-spacing: -0.012em;
+  font-weight: 500;
+  font-family: var(--font-display);
+}
+.t-4 {
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: -0.006em;
+  font-weight: 500;
+  font-family: var(--font-display);
+}
+
+.body-lg {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-700);
+}
+.body {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-700);
+}
+.body-sm {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink-600);
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-600);
+  font-weight: 500;
+  font-family: var(--font-mono);
+}
+.mono-sm {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  font-family: var(--font-mono);
+  color: var(--ink-700);
+}
+.mono {
+  font-family: var(--font-mono);
+}
+
+/* ====== Surfaces (.card paper bg BEFORE .surface-* overrides) ====== */
+.card {
+  background: var(--paper);
+  border-radius: var(--r-lg);
+  box-shadow: var(--sh-1);
+  border: 1px solid rgba(14, 19, 17, 0.04);
+}
+.card-flat {
+  background: var(--paper);
+  border-radius: var(--r-lg);
+  border: 1px solid var(--ink-200);
+  box-shadow: none;
+}
+
+.surface-paper {
+  background: var(--paper);
+  color: var(--ink-900);
+}
+.surface-paper-2 {
+  background: var(--paper-2);
+  color: var(--ink-900);
+}
+.surface-ink {
+  background: var(--ink-900);
+  color: var(--paper);
+  border-color: transparent;
+}
+.surface-mist {
+  background: var(--mist-deep);
+  color: var(--paper);
+  border-color: transparent;
+}
+.surface-sage {
+  background: var(--sage-100);
+  color: var(--ink-900);
+}
+.surface-sage-deep {
+  background: var(--sage-500);
+  color: var(--paper);
+  border-color: transparent;
+}
+
+/* Nested overrides on dark surfaces */
+.surface-ink .eyebrow,
+.surface-mist .eyebrow {
+  color: var(--ink-300);
+}
+.surface-sage .eyebrow {
+  color: var(--sage-700);
+}
+.surface-sage-deep .eyebrow {
+  color: var(--sage-100);
+}
+.surface-ink .body,
+.surface-mist .body,
+.surface-ink .body-lg,
+.surface-mist .body-lg {
+  color: var(--ink-200);
+}
+.surface-ink .body-sm,
+.surface-mist .body-sm {
+  color: var(--ink-300);
+}
+.surface-ink .mono-sm,
+.surface-mist .mono-sm {
+  color: var(--ink-300);
+}
+.surface-ink .btn-ghost,
+.surface-mist .btn-ghost {
+  color: var(--paper);
+  border-color: rgba(246, 246, 242, 0.32);
+}
+
+/* ====== Buttons ====== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 20px;
+  border-radius: var(--r-pill);
+  font: 500 14px/1 var(--font-display);
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+.btn-primary {
+  background: var(--sage-300);
+  color: var(--ink-900);
+}
+.btn-primary:hover {
+  background: var(--sage-400);
+  color: var(--paper);
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--ink-900);
+  border-color: var(--ink-300);
+}
+.btn-ghost:hover {
+  background: var(--ink-100);
+}
+.btn-sm {
+  padding: 8px 14px;
+  font-size: 12px;
+}
+
+/* ====== Chips ====== */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 11px;
+  border-radius: var(--r-pill);
+  background: var(--ink-100);
+  color: var(--ink-700);
+  font: 500 11px/1 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.chip-green {
+  background: var(--sage-100);
+  color: var(--sage-700);
+}
+.chip-amber {
+  background: rgba(233, 162, 59, 0.16);
+  color: #8b5a16;
+}
+.chip-red {
+  background: rgba(212, 74, 56, 0.14);
+  color: #8a2618;
+}
+.chip-blue {
+  background: rgba(79, 125, 176, 0.14);
+  color: #2d4d72;
+}
+.chip-ink {
+  background: var(--ink-900);
+  color: var(--paper);
+}
+.chip-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+/* ====== Misc ====== */
+.divider {
+  height: 1px;
+  background: var(--ink-200);
+  width: 100%;
+}
+.divider-vert {
+  width: 1px;
+  background: var(--ink-200);
+  align-self: stretch;
+}
+
+.hr-dotted {
+  border: 0;
+  border-top: 1px dashed var(--ink-300);
+  margin: 0;
+}
+
+/* DO NOT abuse — only literal image placeholders */
+.ph {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  color: var(--ink-500);
+  background: var(--paper-2);
+  border-radius: var(--r-md);
+  display: grid;
+  place-items: center;
+  letter-spacing: 0.12em;
+}
+
+/* Criticality matrix cells */
+.crit-cell {
+  border: 1px solid var(--ink-200);
+  border-radius: var(--r-sm);
+  padding: 8px;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-700);
+}
+.crit-low {
+  background: var(--sage-50);
+}
+.crit-mod {
+  background: rgba(233, 162, 59, 0.12);
+}
+.crit-high {
+  background: rgba(212, 74, 56, 0.10);
+}
+.crit-very-high {
+  background: rgba(212, 74, 56, 0.22);
+  color: var(--ink-900);
+}
+.crit-extreme {
+  background: var(--signal-red);
+  color: var(--paper);
+}
+
+.spark-card {
+  background: var(--paper);
+  border: 1px solid var(--ink-200);
+  border-radius: var(--r-md);
+  padding: 14px 16px;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--ink-200);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-300);
 }
